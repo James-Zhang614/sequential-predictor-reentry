@@ -1,0 +1,251 @@
+table,panel,target,metric,manuscript,computed,tolerance,match
+1,developed,baseline,observations,3829,3829,0,True
+1,developed,baseline,months,241,241,0,True
+1,developed,baseline,mean,39.54,39.53503752,0.005,True
+1,developed,baseline,combination,39.37,39.36723846,0.005,True
+1,developed,baseline,ridge,40.56,40.55816161,0.005,True
+1,developed,baseline,enet,41.03,41.02695801,0.005,True
+1,developed,baseline,lasso,41.16,41.15636516,0.005,True
+1,emerging,baseline,observations,2155,2155,0,True
+1,emerging,baseline,months,216,216,0,True
+1,emerging,baseline,mean,40.38,40.38467077,0.005,True
+1,emerging,baseline,combination,40.5,40.49654613,0.005,True
+1,emerging,baseline,ridge,41.28,41.28173362,0.005,True
+1,emerging,baseline,enet,41.66,41.65574069,0.005,True
+1,emerging,baseline,lasso,41.52,41.52428845,0.005,True
+9,developed,pooled,theta,-0.09,-0.0884506532,0.005,True
+9,developed,pooled,nw,0.06,0.06429078444,0.005,True
+9,developed,pooled,clock,217,217.215247,0.5,True
+9,developed,pooled,effective,217,217.215247,0.5,True
+9,developed,pooled,lower,-0.34,-0.3422484274,0.005,True
+9,developed,pooled,upper,0.15,0.1477021459,0.005,True
+9,developed,pooled,open_month,,,0,True
+9,developed,pooled,full_each,45,45,0,True
+9,developed,pooled,full_avg,38,38,0,True
+9,developed,pooled,half_each,103,103,0,True
+9,developed,pooled,half_avg,105,105,0,True
+9,developed,standardised,theta,-0.06,-0.06391759726,0.005,True
+9,developed,standardised,nw,0.08,0.07782030383,0.005,True
+9,developed,standardised,clock,217,217.215247,0.5,True
+9,developed,standardised,effective,90,90.45414898,0.5,True
+9,developed,standardised,lower,-0.46,-0.4631966449,0.005,True
+9,developed,standardised,upper,0.28,0.2846900924,0.005,True
+9,developed,standardised,open_month,,,0,True
+9,developed,standardised,full_each,45,45,0,True
+9,developed,standardised,full_avg,82,82,0,True
+9,developed,standardised,half_each,103,103,0,True
+9,developed,standardised,half_avg,,,0,True
+9,developed,average,theta,-0.01,-0.006037369342,0.005,True
+9,developed,average,nw,0.08,0.07563238149,0.005,True
+9,developed,average,clock,188,187.5720766,0.5,True
+9,developed,average,effective,45,44.97421809,0.5,True
+9,developed,average,lower,-0.57,-0.5657716098,0.005,True
+9,developed,average,upper,0.48,0.4835320119,0.005,True
+9,developed,average,open_month,,,0,True
+9,developed,average,full_each,59,59,0,True
+9,developed,average,full_avg,224,224,0,True
+9,developed,average,half_each,110,110,0,True
+9,developed,average,half_avg,,,0,True
+9,developed,common,theta,0.41,0.4061180268,0.005,True
+9,developed,common,nw,0.9,0.9043223533,0.005,True
+9,developed,common,clock,0.9,0.8803693071,0.05,True
+9,developed,common,effective,0.6,0.5787915232,0.05,True
+9,developed,common,lower,-4.7,-4.701838156,0.005,True
+9,developed,common,upper,4.58,4.580746106,0.005,True
+9,developed,common,open_month,,,0,True
+9,developed,common,full_each,,,0,True
+9,developed,common,full_avg,,,0,True
+9,developed,common,half_each,,,0,True
+9,developed,common,half_avg,,,0,True
+9,developed,relative,theta,-0.05,-0.05272174063,0.005,True
+9,developed,relative,nw,0.05,0.04746625844,0.005,True
+9,developed,relative,clock,471,471.0426785,0.5,True
+9,developed,relative,effective,229,228.5847395,0.5,True
+9,developed,relative,lower,-0.27,-0.2714154108,0.005,True
+9,developed,relative,upper,0.21,0.2058305524,0.005,True
+9,developed,relative,open_month,,,0,True
+9,developed,relative,full_each,35,35,0,True
+9,developed,relative,full_avg,43,43,0,True
+9,developed,relative,half_each,43,43,0,True
+9,developed,relative,half_avg,156,156,0,True
+9,emerging,pooled,theta,-0.19,-0.1907219777,0.005,True
+9,emerging,pooled,nw,0.1,0.09757742008,0.005,True
+9,emerging,pooled,clock,70,70.30682545,0.5,True
+9,emerging,pooled,effective,70,70.30682545,0.5,True
+9,emerging,pooled,lower,-0.6,-0.6026800162,0.005,True
+9,emerging,pooled,upper,0.27,0.2684497997,0.005,True
+9,emerging,pooled,open_month,,,0,True
+9,emerging,pooled,full_each,138,138,0,True
+9,emerging,pooled,full_avg,146,146,0,True
+9,emerging,pooled,half_each,201,201,0,True
+9,emerging,pooled,half_avg,,,0,True
+9,emerging,standardised,theta,-0.14,-0.1359631956,0.005,True
+9,emerging,standardised,nw,0.12,0.1198010223,0.005,True
+9,emerging,standardised,clock,70,70.30682545,0.5,True
+9,emerging,standardised,effective,20,20.05476098,0.5,True
+9,emerging,standardised,lower,-0.94,-0.9408103104,0.005,True
+9,emerging,standardised,upper,0.69,0.6917191831,0.005,True
+9,emerging,standardised,open_month,,,0,True
+9,emerging,standardised,full_each,138,138,0,True
+9,emerging,standardised,full_avg,,,0,True
+9,emerging,standardised,half_each,201,201,0,True
+9,emerging,standardised,half_avg,,,0,True
+9,emerging,average,theta,-0.04,-0.03839816543,0.005,True
+9,emerging,average,nw,0.16,0.1613802398,0.005,True
+9,emerging,average,clock,67,67.05046838,0.5,True
+9,emerging,average,effective,15,15.14991723,0.5,True
+9,emerging,average,lower,-1.04,-1.036710991,0.005,True
+9,emerging,average,upper,0.97,0.9685273553,0.005,True
+9,emerging,average,open_month,,,0,True
+9,emerging,average,full_each,146,146,0,True
+9,emerging,average,full_avg,,,0,True
+9,emerging,average,half_each,202,202,0,True
+9,emerging,average,half_avg,,,0,True
+9,emerging,common,theta,-0.06,-0.05989087546,0.005,True
+9,emerging,common,nw,0.32,0.3249706677,0.005,True
+9,emerging,common,clock,3,2.963614039,0.05,True
+9,emerging,common,effective,2.7,2.655229921,0.05,True
+9,emerging,common,lower,-2.47,-2.466204608,0.005,True
+9,emerging,common,upper,2.38,2.380146104,0.005,True
+9,emerging,common,open_month,,,0,True
+9,emerging,common,full_each,,,0,True
+9,emerging,common,full_avg,,,0,True
+9,emerging,common,half_each,,,0,True
+9,emerging,common,half_avg,,,0,True
+9,emerging,relative,theta,-0.02,-0.0238248149,0.005,True
+9,emerging,relative,nw,0.12,0.1237757811,0.005,True
+9,emerging,relative,clock,95,94.67221154,0.5,True
+9,emerging,relative,effective,47,47.17192124,0.5,True
+9,emerging,relative,lower,-0.61,-0.607260237,0.005,True
+9,emerging,relative,upper,0.55,0.5468060635,0.005,True
+9,emerging,relative,open_month,,,0,True
+9,emerging,relative,full_each,107,107,0,True
+9,emerging,relative,full_avg,,,0,True
+9,emerging,relative,half_each,154,154,0,True
+9,emerging,relative,half_avg,,,0,True
+10,developed,dropped_lasso on lasso,theta,-0.09,-0.0884506532,0.005,True
+10,developed,dropped_lasso on lasso,clock,217,217.215247,0.5,True
+10,developed,dropped_lasso on lasso,lower,-0.34,-0.3422484274,0.005,True
+10,developed,dropped_lasso on lasso,upper,0.15,0.1477021459,0.005,True
+10,developed,dropped_lasso on lasso,full_avg,38,38,0,True
+10,developed,dropped_lasso on lasso,half_avg,105,105,0,True
+10,developed,dropped_lasso on lasso,half,0.48,0.4808247011,0.005,True
+10,developed,dropped_lasso on lasso,full,1.9,1.900623081,0.005,True
+10,developed,dropped_lasso on lasso,open_month,,,0,True
+10,developed,dropped_enet on enet,theta,-0.13,-0.1335863148,0.005,True
+10,developed,dropped_enet on enet,clock,218,217.9185981,0.5,True
+10,developed,dropped_enet on enet,lower,-0.38,-0.3767487387,0.005,True
+10,developed,dropped_enet on enet,upper,0.11,0.107620431,0.005,True
+10,developed,dropped_enet on enet,full_avg,40,40,0,True
+10,developed,dropped_enet on enet,half_avg,72,72,0,True
+10,developed,dropped_enet on enet,half,0.42,0.4176264919,0.005,True
+10,developed,dropped_enet on enet,full,1.87,1.865496691,0.005,True
+10,developed,dropped_enet on enet,open_month,,,0,True
+10,developed,dropped_lasso on mean,theta,-0.03,-0.02863797449,0.005,True
+10,developed,dropped_lasso on mean,clock,267,266.9382222,0.5,True
+10,developed,dropped_lasso on mean,lower,-0.26,-0.2624208913,0.005,True
+10,developed,dropped_lasso on mean,upper,0.19,0.1936117091,0.005,True
+10,developed,dropped_lasso on mean,full_avg,40,40,0,True
+10,developed,dropped_lasso on mean,half_avg,142,142,0,True
+10,developed,dropped_lasso on mean,half,0.42,0.4159768954,0.005,True
+10,developed,dropped_lasso on mean,full,2.22,2.224720092,0.005,True
+10,developed,dropped_lasso on mean,open_month,,,0,True
+10,developed,lasso on mean,theta,-0.04,-0.04125860074,0.005,True
+10,developed,lasso on mean,clock,89,89.08824235,0.5,True
+10,developed,lasso on mean,lower,-0.44,-0.4395112023,0.005,True
+10,developed,lasso on mean,upper,0.34,0.3440281108,0.005,True
+10,developed,lasso on mean,full_avg,104,104,0,True
+10,developed,lasso on mean,half_avg,,,0,True
+10,developed,lasso on mean,half,0.39,0.388368512,0.005,True
+10,developed,lasso on mean,full,1.62,1.621327639,0.005,True
+10,developed,lasso on mean,open_month,,,0,True
+10,developed,ridge on mean,theta,0.02,0.02289898444,0.005,True
+10,developed,ridge on mean,clock,51,50.63064837,0.5,True
+10,developed,ridge on mean,lower,-0.5,-0.5029529432,0.005,True
+10,developed,ridge on mean,upper,0.53,0.529683485,0.005,True
+10,developed,ridge on mean,full_avg,,,0,True
+10,developed,ridge on mean,half_avg,,,0,True
+10,developed,ridge on mean,half,0.1,0.09949829823,0.005,True
+10,developed,ridge on mean,full,1.02,1.023124091,0.005,True
+10,developed,ridge on mean,open_month,,,0,True
+10,developed,enet on mean,theta,-0.07,-0.07103704957,0.005,True
+10,developed,enet on mean,clock,82,82.19919939,0.5,True
+10,developed,enet on mean,lower,-0.48,-0.4821718252,0.005,True
+10,developed,enet on mean,upper,0.34,0.3424514058,0.005,True
+10,developed,enet on mean,full_avg,104,104,0,True
+10,developed,enet on mean,half_avg,,,0,True
+10,developed,enet on mean,half,0.36,0.3599470607,0.005,True
+10,developed,enet on mean,full,1.49,1.49192049,0.005,True
+10,developed,enet on mean,open_month,,,0,True
+10,developed,combination on mean,theta,0.69,0.6928403024,0.005,True
+10,developed,combination on mean,clock,2.2,2.19103856,0.05,True
+10,developed,combination on mean,lower,-1.82,-1.821220327,0.005,True
+10,developed,combination on mean,upper,3.16,3.16122461,0.005,True
+10,developed,combination on mean,full_avg,,,0,True
+10,developed,combination on mean,half_avg,,,0,True
+10,developed,combination on mean,half,-0.1,-0.09652994697,0.005,True
+10,developed,combination on mean,full,-0.17,-0.1677990582,0.005,True
+10,developed,combination on mean,open_month,,,0,True
+10,emerging,dropped_lasso on lasso,theta,-0.19,-0.1907219777,0.005,True
+10,emerging,dropped_lasso on lasso,clock,70,70.30682545,0.5,True
+10,emerging,dropped_lasso on lasso,lower,-0.6,-0.6026800162,0.005,True
+10,emerging,dropped_lasso on lasso,upper,0.27,0.2684497997,0.005,True
+10,emerging,dropped_lasso on lasso,full_avg,146,146,0,True
+10,emerging,dropped_lasso on lasso,half_avg,,,0,True
+10,emerging,dropped_lasso on lasso,half,0.56,0.5645197933,0.005,True
+10,emerging,dropped_lasso on lasso,full,2.11,2.107755579,0.005,True
+10,emerging,dropped_lasso on lasso,open_month,,,0,True
+10,emerging,dropped_enet on enet,theta,-0.13,-0.1314522311,0.005,True
+10,emerging,dropped_enet on enet,clock,70,69.8238204,0.5,True
+10,emerging,dropped_enet on enet,lower,-0.56,-0.5636729292,0.005,True
+10,emerging,dropped_enet on enet,upper,0.32,0.320379455,0.005,True
+10,emerging,dropped_enet on enet,full_avg,137,137,0,True
+10,emerging,dropped_enet on enet,half_avg,,,0,True
+10,emerging,dropped_enet on enet,half,0.03,0.02569889766,0.005,True
+10,emerging,dropped_enet on enet,full,1.07,1.074229983,0.005,True
+10,emerging,dropped_enet on enet,open_month,,,0,True
+10,emerging,dropped_lasso on mean,theta,-0.09,-0.09098116321,0.005,True
+10,emerging,dropped_lasso on mean,clock,87,87.40539549,0.5,True
+10,emerging,dropped_lasso on mean,lower,-0.48,-0.4769203383,0.005,True
+10,emerging,dropped_lasso on mean,upper,0.31,0.3141063905,0.005,True
+10,emerging,dropped_lasso on mean,full_avg,146,146,0,True
+10,emerging,dropped_lasso on mean,half_avg,,,0,True
+10,emerging,dropped_lasso on mean,half,0.54,0.5358358976,0.005,True
+10,emerging,dropped_lasso on mean,full,2.4,2.400544153,0.005,True
+10,emerging,dropped_lasso on mean,open_month,,,0,True
+10,emerging,lasso on mean,theta,-0.15,-0.1499572373,0.005,True
+10,emerging,lasso on mean,clock,22,22.4362291,0.5,True
+10,emerging,lasso on mean,lower,-0.9,-0.9032475507,0.005,True
+10,emerging,lasso on mean,upper,0.65,0.6490968204,0.005,True
+10,emerging,lasso on mean,full_avg,,,0,True
+10,emerging,lasso on mean,half_avg,,,0,True
+10,emerging,lasso on mean,half,0.4,0.4043612671,0.005,True
+10,emerging,lasso on mean,full,1.14,1.139617688,0.005,True
+10,emerging,lasso on mean,open_month,,,0,True
+10,emerging,ridge on mean,theta,-0.22,-0.2230831099,0.005,True
+10,emerging,ridge on mean,clock,24,23.58450556,0.5,True
+10,emerging,ridge on mean,lower,-0.95,-0.9516857614,0.005,True
+10,emerging,ridge on mean,upper,0.56,0.5582578528,0.005,True
+10,emerging,ridge on mean,full_avg,,,0,True
+10,emerging,ridge on mean,half_avg,,,0,True
+10,emerging,ridge on mean,half,0.3,0.3022931361,0.005,True
+10,emerging,ridge on mean,full,0.9,0.8970628532,0.005,True
+10,emerging,ridge on mean,open_month,,,0,True
+10,emerging,enet on mean,theta,-0.14,-0.1430884738,0.005,True
+10,emerging,enet on mean,clock,23,23.22834281,0.5,True
+10,emerging,enet on mean,lower,-0.89,-0.8932862454,0.005,True
+10,emerging,enet on mean,upper,0.63,0.6324614873,0.005,True
+10,emerging,enet on mean,full_avg,,,0,True
+10,emerging,enet on mean,half_avg,,,0,True
+10,emerging,enet on mean,half,0.46,0.4606454603,0.005,True
+10,emerging,enet on mean,full,1.27,1.271069929,0.005,True
+10,emerging,enet on mean,open_month,,,0,True
+10,emerging,combination on mean,theta,-0.55,-0.5502402884,0.005,True
+10,emerging,combination on mean,clock,1.5,1.488840321,0.05,True
+10,emerging,combination on mean,lower,-3.63,-3.625008289,0.005,True
+10,emerging,combination on mean,upper,2.48,2.484157242,0.005,True
+10,emerging,combination on mean,full_avg,,,0,True
+10,emerging,combination on mean,half_avg,,,0,True
+10,emerging,combination on mean,half,0.05,0.0466948731,0.005,True
+10,emerging,combination on mean,full,0.11,0.1118753644,0.005,True
+10,emerging,combination on mean,open_month,,,0,True
