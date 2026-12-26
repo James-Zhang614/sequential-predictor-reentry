@@ -28,3 +28,5 @@ The reproduction code and documentation in this section were prepared with AI as
 ## Use of AI
 
 The author conducted the research independently and wrote the manuscript as its sole author. AI tools were used only to check mathematical derivations, code and experimental results and to assist with typesetting. The separate verification scripts and public replication of selected results were prepared with AI assistance, as documented in Appendix C and the accompanying code.
+
+The disclosure in revision 9 corrects and supersedes the wording on authorship and AI use in revision 8. The revision 8 archive is preserved unchanged for reproducibility.
