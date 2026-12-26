@@ -1,0 +1,4 @@
+case,exposure,immediate_if_right,immediate_if_useless,rule_if_right,rule_if_useless,break_even_belief
+perfect,full,138.111608,-140.943358,82.073571,0.0,0.715516092268511
+perfect,half,103.583706,-35.23584,82.073571,0.0,0.6209398992615776
+half right,half,36.244772,-35.23584,5.045473,0.0,0.5303795631405243

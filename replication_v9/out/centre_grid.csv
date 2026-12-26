@@ -1,0 +1,121 @@
+case,centre,c,runs,miss_upper,miss_lower,wrong_full,wrong_half,rejected_full,rejected_half
+useless,0.0,1.0,500,4,2,0,0,500,232
+useless,0.0,1.5,500,0,0,0,0,495,95
+useless,0.0,2.0,500,0,0,0,0,484,31
+useless,0.0,3.0,500,0,0,0,0,353,2
+useless,0.25,1.0,500,4,3,0,0,500,202
+useless,0.25,1.5,500,0,0,0,0,493,80
+useless,0.25,2.0,500,0,0,0,0,479,28
+useless,0.25,3.0,500,0,0,0,0,344,2
+useless,0.5,1.0,500,2,10,0,0,500,171
+useless,0.5,1.5,500,0,1,0,0,493,66
+useless,0.5,2.0,500,0,0,0,0,473,24
+useless,0.5,3.0,500,0,0,0,0,332,2
+useless,1.0,1.0,500,0,367,0,0,499,98
+useless,1.0,1.5,500,0,75,0,0,486,37
+useless,1.0,2.0,500,0,16,0,0,450,8
+useless,1.0,3.0,500,0,2,0,0,297,0
+useless,running,1.0,500,4,6,0,0,500,222
+useless,running,1.5,500,0,0,0,0,494,93
+useless,running,2.0,500,0,0,0,0,479,31
+useless,running,3.0,500,0,0,0,0,349,2
+half right,0.0,1.0,500,9,0,0,0,1,0
+half right,0.0,1.5,500,0,0,0,0,0,0
+half right,0.0,2.0,500,0,0,0,0,0,0
+half right,0.0,3.0,500,0,0,0,0,0,0
+half right,0.25,1.0,500,1,0,0,0,0,0
+half right,0.25,1.5,500,0,0,0,0,0,0
+half right,0.25,2.0,500,0,0,0,0,0,0
+half right,0.25,3.0,500,0,0,0,0,0,0
+half right,0.5,1.0,500,1,0,0,0,0,0
+half right,0.5,1.5,500,0,0,0,0,0,0
+half right,0.5,2.0,500,0,0,0,0,0,0
+half right,0.5,3.0,500,0,0,0,0,0,0
+half right,1.0,1.0,500,0,3,0,0,0,0
+half right,1.0,1.5,500,0,0,0,0,0,0
+half right,1.0,2.0,500,0,0,0,0,0,0
+half right,1.0,3.0,500,0,0,0,0,0,0
+half right,running,1.0,500,3,1,0,0,0,0
+half right,running,1.5,500,0,0,0,0,0,0
+half right,running,2.0,500,0,0,0,0,0,0
+half right,running,3.0,500,0,0,0,0,0,0
+perfect,0.0,1.0,500,293,0,0,0,0,0
+perfect,0.0,1.5,500,48,0,0,0,0,0
+perfect,0.0,2.0,500,10,0,0,0,0,0
+perfect,0.0,3.0,500,2,0,0,0,0,0
+perfect,0.25,1.0,500,59,0,0,0,0,0
+perfect,0.25,1.5,500,7,0,0,0,0,0
+perfect,0.25,2.0,500,2,0,0,0,0,0
+perfect,0.25,3.0,500,0,0,0,0,0,0
+perfect,0.5,1.0,500,10,0,0,0,0,0
+perfect,0.5,1.5,500,1,0,0,0,0,0
+perfect,0.5,2.0,500,0,0,0,0,0,0
+perfect,0.5,3.0,500,0,0,0,0,0,0
+perfect,1.0,1.0,500,2,1,0,0,0,0
+perfect,1.0,1.5,500,0,0,0,0,0,0
+perfect,1.0,2.0,500,0,0,0,0,0,0
+perfect,1.0,3.0,500,0,0,0,0,0,0
+perfect,running,1.0,500,14,1,0,0,0,0
+perfect,running,1.5,500,3,0,0,0,0,0
+perfect,running,2.0,500,0,0,0,0,0,0
+perfect,running,3.0,500,0,0,0,0,0,0
+perfect in half of the markets,0.0,1.0,300,19,0,0,0,2,0
+perfect in half of the markets,0.0,1.5,300,2,0,0,0,0,0
+perfect in half of the markets,0.0,2.0,300,0,0,0,0,0,0
+perfect in half of the markets,0.0,3.0,300,0,0,0,0,0,0
+perfect in half of the markets,0.25,1.0,300,2,0,0,0,0,0
+perfect in half of the markets,0.25,1.5,300,0,0,0,0,0,0
+perfect in half of the markets,0.25,2.0,300,0,0,0,0,0,0
+perfect in half of the markets,0.25,3.0,300,0,0,0,0,0,0
+perfect in half of the markets,0.5,1.0,300,1,0,0,0,0,0
+perfect in half of the markets,0.5,1.5,300,0,0,0,0,0,0
+perfect in half of the markets,0.5,2.0,300,0,0,0,0,0,0
+perfect in half of the markets,0.5,3.0,300,0,0,0,0,0,0
+perfect in half of the markets,1.0,1.0,300,0,21,0,0,0,0
+perfect in half of the markets,1.0,1.5,300,0,5,0,0,0,0
+perfect in half of the markets,1.0,2.0,300,0,0,0,0,0,0
+perfect in half of the markets,1.0,3.0,300,0,0,0,0,0,0
+perfect in half of the markets,running,1.0,300,2,3,0,0,0,0
+perfect in half of the markets,running,1.5,300,0,0,0,0,0,0
+perfect in half of the markets,running,2.0,300,0,0,0,0,0,0
+perfect in half of the markets,running,3.0,300,0,0,0,0,0,0
+"perfect until 2012, then useless",0.0,1.0,300,114,0,5,0,216,1
+"perfect until 2012, then useless",0.0,1.5,300,18,0,1,0,104,0
+"perfect until 2012, then useless",0.0,2.0,300,9,0,0,0,46,0
+"perfect until 2012, then useless",0.0,3.0,300,1,0,0,0,5,0
+"perfect until 2012, then useless",0.25,1.0,300,19,0,2,0,176,1
+"perfect until 2012, then useless",0.25,1.5,300,3,0,0,0,83,0
+"perfect until 2012, then useless",0.25,2.0,300,1,0,0,0,35,0
+"perfect until 2012, then useless",0.25,3.0,300,0,0,0,0,5,0
+"perfect until 2012, then useless",0.5,1.0,300,4,0,0,0,136,1
+"perfect until 2012, then useless",0.5,1.5,300,1,0,0,0,66,0
+"perfect until 2012, then useless",0.5,2.0,300,0,0,0,0,25,0
+"perfect until 2012, then useless",0.5,3.0,300,0,0,0,0,2,0
+"perfect until 2012, then useless",1.0,1.0,300,1,47,0,0,95,0
+"perfect until 2012, then useless",1.0,1.5,300,0,2,0,0,38,0
+"perfect until 2012, then useless",1.0,2.0,300,0,0,0,0,14,0
+"perfect until 2012, then useless",1.0,3.0,300,0,0,0,0,2,0
+"perfect until 2012, then useless",running,1.0,300,4,4,1,0,138,1
+"perfect until 2012, then useless",running,1.5,300,2,0,0,0,67,0
+"perfect until 2012, then useless",running,2.0,300,0,0,0,0,30,0
+"perfect until 2012, then useless",running,3.0,300,0,0,0,0,5,0
+"useless until 2012, then perfect",0.0,1.0,300,43,1,0,0,0,0
+"useless until 2012, then perfect",0.0,1.5,300,3,0,0,0,0,0
+"useless until 2012, then perfect",0.0,2.0,300,0,0,0,0,0,0
+"useless until 2012, then perfect",0.0,3.0,300,0,0,0,0,0,0
+"useless until 2012, then perfect",0.25,1.0,300,4,2,0,0,0,0
+"useless until 2012, then perfect",0.25,1.5,300,0,0,0,0,0,0
+"useless until 2012, then perfect",0.25,2.0,300,0,0,0,0,0,0
+"useless until 2012, then perfect",0.25,3.0,300,0,0,0,0,0,0
+"useless until 2012, then perfect",0.5,1.0,300,1,6,0,0,0,0
+"useless until 2012, then perfect",0.5,1.5,300,0,0,0,0,0,0
+"useless until 2012, then perfect",0.5,2.0,300,0,0,0,0,0,0
+"useless until 2012, then perfect",0.5,3.0,300,0,0,0,0,0,0
+"useless until 2012, then perfect",1.0,1.0,300,0,110,0,0,0,0
+"useless until 2012, then perfect",1.0,1.5,300,0,23,0,0,0,0
+"useless until 2012, then perfect",1.0,2.0,300,0,7,0,0,0,0
+"useless until 2012, then perfect",1.0,3.0,300,0,1,0,0,0,0
+"useless until 2012, then perfect",running,1.0,300,3,4,0,0,0,0
+"useless until 2012, then perfect",running,1.5,300,0,0,0,0,0,0
+"useless until 2012, then perfect",running,2.0,300,0,0,0,0,0,0
+"useless until 2012, then perfect",running,3.0,300,0,0,0,0,0,0

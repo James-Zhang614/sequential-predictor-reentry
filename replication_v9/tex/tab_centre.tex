@@ -1,0 +1,55 @@
+\begin{table}[htbp]
+\caption{Average bounds under other centres and envelope constants}\label{tab:centre}
+\footnotesize
+\setlength{\tabcolsep}{2.6pt}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.11\linewidth}RRRRRRRRRRRRRR@{}}
+\toprule
+ & \multicolumn{5}{c}{$U_n$ ever wrong, percent} & \multicolumn{5}{c}{$L_n$ ever wrong, percent} & \multicolumn{4}{c}{Half exposure rejected, percent}\\
+\cmidrule(lr){2-6}\cmidrule(lr){7-11}\cmidrule(l){12-15}
+Centre & sum (b) & $c=1$ & $1.5$ & $2$ & $3$ & sum (a) & $c=1$ & $1.5$ & $2$ & $3$ & $c=1$ & $1.5$ & $2$ & $3$\\
+\midrule
+\multicolumn{15}{@{}l}{\emph{Useless, $\theta=0$, 500 runs}}\\
+\quad $0$ & 0.78 & 0.8 & 0 & 0 & 0 & 0.78 & 0.4 & 0 & 0 & 0 & 46.4 & 19.0 & 6.2 & 0.4\\
+\quad $\frac14$ & 0.78 & 0.8 & 0 & 0 & 0 & 0.91 & 0.6 & 0 & 0 & 0 & 40.4 & 16.0 & 5.6 & 0.4\\
+\quad $\frac12$ & 0.78 & 0.4 & 0 & 0 & 0 & 1.31 & 2.0 & 0.2 & 0 & 0 & 34.2 & 13.2 & 4.8 & 0.4\\
+\quad $1$ & 0.78 & 0 & 0 & 0 & 0 & 2.88 & 73.4 & 15.0 & 3.2 & 0.4 & 19.6 & 7.4 & 1.6 & 0\\
+\quad Running & 0.78 & 0.8 & 0 & 0 & 0 & 0.80 & 1.2 & 0 & 0 & 0 & 44.4 & 18.6 & 6.2 & 0.4\\
+\midrule
+\multicolumn{15}{@{}l}{\emph{Half right, $\theta=\frac12$, 500 runs}}\\
+\quad $0$ & 1.28 & 1.8 & 0 & 0 & 0 & 0.76 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0\\
+\quad $\frac14$ & 0.89 & 0.2 & 0 & 0 & 0 & 0.76 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0\\
+\quad $\frac12$ & 0.76 & 0.2 & 0 & 0 & 0 & 0.76 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0\\
+\quad $1$ & 0.76 & 0 & 0 & 0 & 0 & 1.28 & 0.6 & 0 & 0 & 0 & 0 & 0 & 0 & 0\\
+\quad Running & 0.80 & 0.6 & 0 & 0 & 0 & 0.77 & 0.2 & 0 & 0 & 0 & 0 & 0 & 0 & 0\\
+\midrule
+\multicolumn{15}{@{}l}{\emph{Perfect, $\theta=1$, 500 runs}}\\
+\quad $0$ & 2.60 & 58.6 & 9.6 & 2.0 & 0.4 & 0.73 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0\\
+\quad $\frac14$ & 1.78 & 11.8 & 1.4 & 0.4 & 0 & 0.73 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0\\
+\quad $\frac12$ & 1.20 & 2.0 & 0.2 & 0 & 0 & 0.73 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0\\
+\quad $1$ & 0.73 & 0.4 & 0 & 0 & 0 & 0.73 & 0.2 & 0 & 0 & 0 & 0 & 0 & 0 & 0\\
+\quad Running & 0.80 & 2.8 & 0.6 & 0 & 0 & 0.73 & 0.2 & 0 & 0 & 0 & 0 & 0 & 0 & 0\\
+\midrule
+\multicolumn{15}{@{}l}{\emph{Perfect in half of the markets, 300 runs}}\\
+\quad $0$ & 1.55 & 6.3 & 0.7 & 0 & 0 & 0.77 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0\\
+\quad $\frac14$ & 1.12 & 0.7 & 0 & 0 & 0 & 0.79 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0\\
+\quad $\frac12$ & 0.89 & 0.3 & 0 & 0 & 0 & 0.87 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0\\
+\quad $1$ & 0.77 & 0 & 0 & 0 & 0 & 1.45 & 7.0 & 1.7 & 0 & 0 & 0 & 0 & 0 & 0\\
+\quad Running & 0.90 & 0.7 & 0 & 0 & 0 & 0.87 & 1.0 & 0 & 0 & 0 & 0 & 0 & 0 & 0\\
+\midrule
+\multicolumn{15}{@{}l}{\emph{Perfect until 2012, then useless, 300 runs}}\\
+\quad $0$ & 1.40 & 38.0 & 6.0 & 3.0 & 0.3 & 0.77 & 0 & 0 & 0 & 0 & 0.3 & 0 & 0 & 0\\
+\quad $\frac14$ & 1.12 & 6.3 & 1.0 & 0.3 & 0 & 0.85 & 0 & 0 & 0 & 0 & 0.3 & 0 & 0 & 0\\
+\quad $\frac12$ & 0.93 & 1.3 & 0.3 & 0 & 0 & 1.12 & 0 & 0 & 0 & 0 & 0.3 & 0 & 0 & 0\\
+\quad $1$ & 0.77 & 0.3 & 0 & 0 & 0 & 2.17 & 15.7 & 0.7 & 0 & 0 & 0 & 0 & 0 & 0\\
+\quad Running & 0.82 & 1.3 & 0.7 & 0 & 0 & 1.06 & 1.3 & 0 & 0 & 0 & 0.3 & 0 & 0 & 0\\
+\midrule
+\multicolumn{15}{@{}l}{\emph{Useless until 2012, then perfect, 300 runs}}\\
+\quad $0$ & 2.09 & 14.3 & 1.0 & 0 & 0 & 0.73 & 0.3 & 0 & 0 & 0 & 0 & 0 & 0 & 0\\
+\quad $\frac14$ & 1.49 & 1.3 & 0 & 0 & 0 & 0.77 & 0.7 & 0 & 0 & 0 & 0 & 0 & 0 & 0\\
+\quad $\frac12$ & 1.07 & 0.3 & 0 & 0 & 0 & 0.88 & 2.0 & 0 & 0 & 0 & 0 & 0 & 0 & 0\\
+\quad $1$ & 0.73 & 0 & 0 & 0 & 0 & 1.31 & 36.7 & 7.7 & 2.3 & 0.3 & 0 & 0 & 0 & 0\\
+\quad Running & 1.07 & 1.0 & 0 & 0 & 0 & 0.74 & 1.3 & 0 & 0 & 0 & 0 & 0 & 0 & 0\\
+\bottomrule
+\end{tabularx}
+\tnote{The runs of Table~\ref*{M-tab:exact} of the paper, portfolio target. Sum (a) and sum (b): noise plus signal in the two parts of Assumption~\ref*{M-as:avg}, in units of the variance estimate, averaged over the runs. A bound is covered by Theorem~\ref*{M-thm:average} if its sum stays below $c$ in every month. Half exposure rejected: $U_n\le\frac14$ in December 2025, which is the right verdict for useless corrections.}
+\end{table}

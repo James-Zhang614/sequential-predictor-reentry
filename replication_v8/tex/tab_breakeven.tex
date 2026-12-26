@@ -1,0 +1,15 @@
+\begin{table}[htbp]
+\caption{Predictability needed from one freshly dropped predictor}\label{tab:breakeven}
+\small
+\begin{tabularx}{\linewidth}{@{}lRRRRR@{}}
+\toprule
+Lasso penalty $\lambda$ & .06 & .10 & .16 & .22 & .30\\
+\midrule
+Correction-to-error ratio $\kappa^2\lambda^2$ & 0.30\% & 0.83\% & 2.12\% & 4.00\% & 7.44\%\\
+True $\Rt$ at which full exposure breaks even & 0.07\% & 0.21\% & 0.53\% & 1.00\% & 1.86\%\\
+True $\Rt$ at which half exposure breaks even & 0.02\% & 0.05\% & 0.13\% & 0.25\% & 0.46\%\\
+Best weight if the true $\Rt$ is 1\% & 1.00 & 1.00 & 0.69 & 0.50 & 0.37\\
+\bottomrule
+\end{tabularx}
+\tnote{\Cref{cor:lasso} with $n=120$, $\kappa=120/132$ and the residual score at the selection boundary. All values refer to months in which the predictor is on the list.}
+\end{table}

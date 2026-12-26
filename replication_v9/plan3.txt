@@ -1,0 +1,36 @@
+PRE-ANALYSIS PLAN 3: A PROSPECTIVE TEST ON DATA FROM JANUARY 2026
+Written on 23 December 2026 (Los Angeles). At this date the web site of Global Factor Data states that its data end in December 2025 (news item of April 2026).
+No return of any market in this plan for a month after December 2025 has been seen in that source.
+From another source, the Kenneth French library, returns of the US market, its size and value factors and twelve US industries up to October 2026 were used in the paper for
+other analyses. The United States is one of about forty markets in this test. No other return after December 2025 has been used.
+
+1. DATA
+   Source     Global Factor Data (jkpfactors.com), monthly, capped value weights: the file with all factors of all countries and the file with the market return of
+              all countries, in the first release that contains months after December 2025 and in every later release until the test ends.
+   Markets    Every three-letter country code in the market file, the United States, Japan, the United Kingdom and Canada included.
+   Entry      In real time: a market is forecast in month t if its last 120 returns are complete and at least 100 factor portfolios are observed on each of the last
+              121 dates, the latest included. Markets may enter, leave and return. No market or month is removed for any other reason.
+   Months     Ledgers start with a capital of one in January 2026. Months before January 2026 are used only to train forecasts and variances.
+2. FORECASTS, CORRECTION, EVIDENCE
+   The reference design of plan2.txt: 120-month window; Lasso penalties .06 .10 .16 .22 .30 chosen on the last 60 known outcomes; watchlist of six months;
+   ridge 12; portfolio weights q / s2; the largest of three variance estimates; c = 1.5; damped bets 1/8 1/4 1/2 1; bets of the average bounds r0 2^(1-k), k = 0..7.
+   One change: the bounds for the average are centred at 1/4 instead of 0. In simulations with a known conditional mean the upper bound with centre 0 fell below the
+   truth in 9.6% of the runs with a perfect correction, because the signal itself adds to the second moment about zero. With centre 1/4 this share is 1.4%.
+3. PRIMARY QUESTIONS (pooled portfolio of all markets; 5% for each)
+   P1  Does the gate open, that is, is the claim rejected that dropped predictors have never been useful since January 2026?
+   P2  Is the claim rejected that full exposure to them has lowered risk on average since January 2026 (upper bound at most 1/2)?
+   P3  Is the claim rejected that no positive exposure has lowered risk on average since January 2026 (lower bound above 0)?
+4. SECONDARY
+   Half exposure; claims about every month; the average market; the common and the relative part; the Lasso as a correction to the 120-month mean.
+5. WHAT TO EXPECT
+   The portfolio of all markets gathered between 9 and 35 units of information a year in 2021 to 2025, 17 on average. If the correction is useless, P2 needs about
+   70 units, or roughly four years. The record of 2006 to 2025 suggests an alignment near zero, no opening, and a yes to P2 around 2030.
+6. REPORTING AND STOPPING
+   The program is run once after every release and its full output is published, whatever it says. The test ends when P2 or P3 is answered with yes and the gate has
+   been read in the same release, or with the data for December 2035. Nothing in the design is changed before that. A release revises earlier returns; the ledgers are
+   recomputed from January 2026 with the latest release, and the output of earlier releases is kept and reported next to it.
+7. DEVIATIONS
+   If the source changes the format or the definition of the files, the smallest change that restores the content is made and described. If the source ends, the test ends.
+
+The program is code/prospective.py. It was tried out on the months from January 2021 to December 2025, which are part of the paper, only to check that it runs.
+This plan and the program files listed in plan3.sha256 were hashed on the day of writing. The monitoring rule of the paper (expiry dates, closing) is not part of the test.

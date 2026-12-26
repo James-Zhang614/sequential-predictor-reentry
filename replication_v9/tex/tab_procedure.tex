@@ -1,0 +1,23 @@
+\begin{table}[htbp]
+\caption{Alignment of the corrections with simulated predictors}\label{tab:procedure}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.25\linewidth}RRRRRRRRR@{}}
+\toprule
+ & & & & \multicolumn{5}{c}{Change in risk} & \\
+\cmidrule(lr){5-9}
+Source of predictability, monthly $\Rt$ & List months & Ratio $\Cr$ & Align\-ment & Lasso$-$ mean & Half exp. & Full exp. & Sceptical prior & Gate & Gate opens\\
+\midrule
+None & 41\% & 9.1\% & $-0.017$ & $+0.315$ & $+0.237$ & $+0.918$ & $+0.035$ & $0.000$ & 0.2\%\\
+One lasting predictor, 1\% & 47\% & 9.0\% & $0.005$ & $+0.311$ & $+0.217$ & $+0.876$ & $+0.031$ & $0.000$ & 0.8\%\\
+One lasting predictor, 2\% & 50\% & 8.7\% & $0.021$ & $+0.277$ & $+0.210$ & $+0.878$ & $+0.026$ & $0.000$ & 0.8\%\\
+One lasting predictor, 4\% & 63\% & 7.8\% & $0.046$ & $+0.096$ & $+0.208$ & $+0.926$ & $+0.032$ & $0.000$ & 1.8\%\\
+One lasting predictor, 8\% & 75\% & 7.9\% & $0.051$ & $-0.493$ & $+0.223$ & $+1.007$ & $+0.043$ & $0.000$ & 2.2\%\\
+Five lasting predictors, 4\% & 57\% & 9.0\% & $0.042$ & $+0.287$ & $+0.230$ & $+1.012$ & $+0.037$ & $0.000$ & 2.2\%\\
+One, replaced every 5 years, 4\% & 50\% & 9.0\% & $0.005$ & $+0.242$ & $+0.225$ & $+0.909$ & $+0.034$ & $0.000$ & 0.8\%\\
+Factor shared by all, 2\% & 60\% & 6.9\% & $0.052$ & $+0.252$ & $+0.174$ & $+0.789$ & $+0.038$ & $0.000$ & 0.8\%\\
+Factor shared by all, 4\% & 73\% & 7.0\% & $0.119$ & $+0.030$ & $+0.130$ & $+0.755$ & $+0.030$ & $0.000$ & 2.2\%\\
+\bottomrule
+\end{tabularx}
+\tnote{400 samples of 312 scored months, 150 predictors with three common factors, monthly variance 20, $t_5$ GARCH innovations, settings of the first plan. Alignment: $\sum\mu_tq_t/\sum q_t^2$ over all samples, from the true conditional mean; its standard errors are between 0.003 and 0.010. The first risk column compares the Lasso with the 120-month mean, the others compare a rule with the Lasso. Negative is better. The last column counts samples with any exposure.}
+\end{table}

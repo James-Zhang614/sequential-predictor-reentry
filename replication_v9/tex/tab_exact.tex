@@ -1,0 +1,38 @@
+\begin{table}[htbp]
+\caption{The whole procedure when the conditional mean is known exactly}\label{tab:exact}
+\footnotesize
+{\setlength{\tabcolsep}{2.6pt}
+\emph{Panel A. Reference design, centre of the average bounds at zero}\par\vspace{2pt}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.2\linewidth}RRRRRRRRRRRRR@{}}
+\toprule
+ & & & \multicolumn{2}{c}{Average $\theta$} & \multicolumn{3}{c}{Gate} & \multicolumn{3}{c}{Rejected by 2025} & \multicolumn{2}{c}{Ever wrong} & \\
+\cmidrule(lr){4-5}\cmidrule(lr){6-8}\cmidrule(lr){9-11}\cmidrule(lr){12-13}
+Corrections are & Runs & Units & true & est. & opens & me\-dian month & full appr. & full, each month & full, avg. & half, avg. & $L_n$ & $U_n$ & $t$-test\\
+\midrule
+Useless, $\theta=0$ & 500 & 141 & $0.00$ & $0.00$ & 0\% & -- & 0\% & 99.8\% & 99\% & 19\% & 0.0\% & 0.0\% & 30\%\\
+Half right, $\theta=\frac12$ & 500 & 145 & $0.50$ & $0.50$ & 99\% & 107 & 0\% & 0.2\% & 0\% & 0\% & 0.0\% & 0.0\% & 100\%\\
+Perfect, $\theta=1$ & 500 & 138 & $1.00$ & $1.00$ & 100\% & 44 & 100\% & 0\% & 0\% & 0\% & 0.0\% & 9.6\% & 100\%\\
+\midrule
+Perfect in half of the markets & 300 & 140 & $0.53$ & $0.54$ & 99.3\% & 92 & 1\% & 0\% & 0\% & 0\% & 0.0\% & 0.7\% & 100\%\\
+Perfect until 2012, then useless & 300 & 143 & $0.25$ & $0.26$ & 97\% & 44 & 37\% & 34\% & 35\% & 0\% & 0.0\% & 6.0\% & 100\%\\
+Useless until 2012, then perfect & 300 & 140 & $0.74$ & $0.74$ & 100\% & 141 & 32\% & 38\% & 0\% & 0\% & 0.0\% & 1.0\% & 100\%\\
+\bottomrule
+\end{tabularx}}
+\par\vspace{7pt}
+{\setlength{\tabcolsep}{2.6pt}
+\emph{Panel B. Centre of the average bounds: condition of \cref{thm:average} and error rates, $c=1.5$}\par\vspace{2pt}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.2\linewidth}RRRRRRRRRRR@{}}
+\toprule
+ & \multicolumn{5}{c}{Perfect corrections, $\theta=1$: upper bound $U_n$} & \multicolumn{6}{c}{Useless corrections, $\theta=0$: lower bound $L_n$}\\
+\cmidrule(lr){2-6}\cmidrule(l){7-12}
+Centre $\tau_0$ & noise & signal & sum & $U_n$ ever wrong & full wrongly rejected & noise & signal & sum & $L_n$ ever wrong & full rejected & half rejected\\
+\midrule
+$0$ (reference design) & 0.73 & 1.87 & 2.60 & 9.6\% & 0.0\% & 0.78 & 0 & 0.78 & 0.0\% & 99.0\% & 19.0\%\\
+$\frac14$ & 0.73 & 1.05 & 1.78 & 1.4\% & 0.0\% & 0.78 & 0.13 & 0.91 & 0.0\% & 98.6\% & 16.0\%\\
+$\frac12$ & 0.73 & 0.47 & 1.20 & 0.2\% & 0.0\% & 0.78 & 0.53 & 1.31 & 0.2\% & 98.6\% & 13.2\%\\
+$1$ & 0.73 & 0 & 0.73 & 0.0\% & 0.0\% & 0.78 & 2.10 & 2.88 & 15.0\% & 97.2\% & 7.4\%\\
+Running, \eqref{eq:posterior} & 0.73 & 0.07 & 0.80 & 0.6\% & 0.0\% & 0.78 & 0.02 & 0.80 & 0.0\% & 98.8\% & 18.6\%\\
+\bottomrule
+\end{tabularx}}
+\tnote{Portfolio target, reference design. Predictors, availability and correlations of the nineteen markets of the first set; returns drawn month by month as $y=B+\theta q+\sigma\varepsilon$ with $t_5$ errors and GARCH volatility, so that $B$, $q$ and $\sigma$ depend on the simulated past and the alignment equals $\theta$ by construction. Full approved (appr.): $\ell_n\ge\frac12$ at some time. Rejected: the claim that full or half exposure helped in each month, or on average (avg.). $t$-test: a one-sided 5\% test consulted every month ever approves. Panel B, 500 runs each: noise and signal are the two parts of \cref{as:avg} in units of the variance estimate, averaged over the runs. The assumption allows a sum of 1.5 in every month. Where the sum is larger, \cref{thm:average} gives no guarantee and the error rate is only a simulation result. Wrongly rejected: full exposure had lowered risk on average.}
+\end{table}

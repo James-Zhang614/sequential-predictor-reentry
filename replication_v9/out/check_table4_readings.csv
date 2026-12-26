@@ -1,0 +1,13 @@
+size,active_share,reading,median,q80,undecided
+size fixed,1.0,"each ledger once, information",7.39999999999999,12.099999999999973,6
+size fixed,1.0,"both in the same month, information",7.39999999999999,12.099999999999973,6
+size fixed,1.0,"each ledger once, 0.1 units for every calendar month",7.4,12.100000000000001,6
+size fixed,0.9,"each ledger once, information",7.499999999999989,12.099999999999973,21
+size fixed,0.9,"both in the same month, information",7.499999999999989,12.099999999999973,21
+size fixed,0.9,"each ledger once, 0.1 units for every calendar month",8.3,13.5,21
+size varies,1.0,"each ledger once, information",8.177451273501731,12.833471166242095,9
+size varies,1.0,"both in the same month, information",8.186100373886747,12.84683658016392,9
+size varies,1.0,"each ledger once, 0.1 units for every calendar month",8.200000000000001,12.9,9
+size varies,0.9,"each ledger once, information",8.160218689930723,12.857867695955743,31
+size varies,0.9,"both in the same month, information",8.166255069213495,12.866816149276382,31
+size varies,0.9,"each ledger once, 0.1 units for every calendar month",9.0,14.4,31

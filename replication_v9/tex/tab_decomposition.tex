@@ -1,0 +1,46 @@
+\begin{table}[htbp]
+\caption{Extra squared error of a forecast over its baseline: variability and covariance}\label{tab:decomposition}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.25\linewidth}RRccRRR@{}}
+\toprule
+Forecast, on baseline & Error of baseline & Variability $\overline{d^2}$ & Twice the covariance $2\overline{de}$ & Change & Break-even $\Rt$ & Active & Right sign\\
+\midrule
+\multicolumn{8}{@{}l}{\emph{First set: the mean has the lower error in 19 of 19 series, 3.8 predictors selected on average}}\\
+\quad Lasso, on mean & 39.54 & 1.69 & $+0.07$ $[-0.65,\,0.93]$ & $+1.62$ $[0.59,\,3.02]$ & 1.07\% & 57\% & 50.5\%\\
+\quad Elastic net, on mean & 39.54 & 1.54 & $+0.05$ $[-0.62,\,0.87]$ & $+1.49$ $[0.54,\,2.77]$ & 0.98\% & 58\% & 50.8\%\\
+\quad Ridge, on mean & 39.54 & 1.65 & $+0.63$ $[-0.50,\,2.23]$ & $+1.02$ $[0.13,\,2.19]$ & 1.04\% & 100\% & 50.3\%\\
+\quad Combination, on mean & 39.54 & 0.05 & $+0.22$ $[-0.07,\,0.62]$ & $-0.17$ $[-0.55,\,0.11]$ & 0.03\% & 100\% & 50.6\%\\
+\quad Dropped predictors, on Lasso & 41.16 & 1.88 & $-0.02$ $[-0.53,\,0.60]$ & $+1.90$ $[1.08,\,2.95]$ & 1.14\% & 51\% & 48.2\%\\
+\midrule
+\multicolumn{8}{@{}l}{\emph{Second set: the mean has the lower error in 14 of 19 series, 2.8 predictors selected on average}}\\
+\quad Lasso, on mean & 40.38 & 0.66 & $-0.48$ $[-1.02,\,0.06]$ & $+1.14$ $[0.56,\,1.74]$ & 0.41\% & 34\% & 48.2\%\\
+\quad Elastic net, on mean & 40.38 & 0.70 & $-0.57$ $[-1.20,\,0.02]$ & $+1.27$ $[0.62,\,1.99]$ & 0.43\% & 36\% & 49.7\%\\
+\quad Ridge, on mean & 40.38 & 0.58 & $-0.31$ $[-0.76,\,0.16]$ & $+0.90$ $[0.39,\,1.46]$ & 0.36\% & 100\% & 49.7\%\\
+\quad Combination, on mean & 40.38 & 0.04 & $-0.07$ $[-0.24,\,0.12]$ & $+0.11$ $[-0.07,\,0.27]$ & 0.02\% & 100\% & 49.7\%\\
+\quad Dropped predictors, on Lasso & 41.52 & 1.96 & $-0.15$ $[-1.46,\,1.12]$ & $+2.11$ $[0.59,\,4.13]$ & 1.18\% & 35\% & 47.1\%\\
+\midrule
+\multicolumn{8}{@{}l}{\emph{Development markets: the mean has the lower error in 4 of 4 series, 2.7 predictors selected on average}}\\
+\quad Lasso, on mean & 23.01 & 0.40 & $+0.02$ $[-0.53,\,0.78]$ & $+0.38$ $[-0.14,\,0.91]$ & 0.44\% & 48\% & 46.8\%\\
+\quad Elastic net, on mean & 23.01 & 0.36 & $+0.03$ $[-0.49,\,0.77]$ & $+0.32$ $[-0.19,\,0.82]$ & 0.39\% & 48\% & 45.6\%\\
+\quad Ridge, on mean & 23.01 & 0.47 & $+0.21$ $[-0.41,\,1.20]$ & $+0.26$ $[-0.30,\,0.78]$ & 0.51\% & 100\% & 50.4\%\\
+\quad Combination, on mean & 23.01 & 0.03 & $+0.01$ $[-0.15,\,0.19]$ & $+0.02$ $[-0.16,\,0.17]$ & 0.03\% & 100\% & 50.1\%\\
+\quad Dropped predictors, on Lasso & 23.39 & 0.61 & $-0.05$ $[-0.85,\,0.51]$ & $+0.66$ $[0.01,\,1.60]$ & 0.65\% & 41\% & 51.0\%\\
+\midrule
+\multicolumn{8}{@{}l}{\emph{US market index: the mean has the lower error in 1 of 1 series, 1.0 predictors selected on average}}\\
+\quad Lasso, on mean & 18.64 & 0.18 & $-0.16$ $[-0.43,\,0.09]$ & $+0.34$ $[0.07,\,0.65]$ & 0.24\% & 29\% & 49.1\%\\
+\quad Elastic net, on mean & 18.64 & 0.17 & $-0.10$ $[-0.37,\,0.15]$ & $+0.27$ $[0.03,\,0.57]$ & 0.23\% & 30\% & 49.0\%\\
+\quad Ridge, on mean & 18.64 & 0.17 & $-0.19$ $[-0.42,\,0.02]$ & $+0.36$ $[0.11,\,0.66]$ & 0.22\% & 100\% & 50.9\%\\
+\quad Combination, on mean & 18.64 & 0.02 & $-0.04$ $[-0.13,\,0.04]$ & $+0.06$ $[-0.02,\,0.15]$ & 0.02\% & 100\% & 51.1\%\\
+\quad Dropped predictors, on Lasso & 18.98 & 0.31 & $+0.02$ $[-0.32,\,0.39]$ & $+0.29$ $[-0.04,\,0.65]$ & 0.41\% & 26\% & 51.0\%\\
+\midrule
+\multicolumn{8}{@{}l}{\emph{US industries, relative returns: the mean has the lower error in 12 of 12 series, 2.9 predictors selected on average}}\\
+\quad Lasso, on mean & 12.16 & 0.32 & $-0.02$ $[-0.19,\,0.14]$ & $+0.34$ $[0.14,\,0.56]$ & 0.65\% & 47\% & 51.9\%\\
+\quad Elastic net, on mean & 12.16 & 0.30 & $-0.02$ $[-0.19,\,0.14]$ & $+0.32$ $[0.13,\,0.53]$ & 0.61\% & 49\% & 52.0\%\\
+\quad Ridge, on mean & 12.16 & 0.25 & $-0.07$ $[-0.20,\,0.05]$ & $+0.32$ $[0.15,\,0.53]$ & 0.52\% & 100\% & 52.3\%\\
+\quad Combination, on mean & 12.16 & 0.01 & $+0.01$ $[-0.02,\,0.04]$ & $0.00$ $[-0.03,\,0.04]$ & 0.03\% & 100\% & 52.2\%\\
+\quad Dropped predictors, on Lasso & 12.49 & 0.56 & $+0.03$ $[-0.12,\,0.16]$ & $+0.53$ $[0.28,\,0.84]$ & 1.12\% & 47\% & 50.5\%\\
+\bottomrule
+\end{tabularx}
+\tnote{Panel B of Table~\ref*{M-tab:candidates} of the paper for all panels, with the dropped predictors added to the Lasso.}
+\end{table}

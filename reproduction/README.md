@@ -2,7 +2,7 @@
 
 [Manuscript](../manuscript.pdf) · [All comparisons](results/verification.csv) · [Input checksums](results/sources.csv) · [Tables and chart](results/)
 
-This is an AI-assisted reimplementation from the revised manuscript. The original V8 experiment archive was unavailable. The programs use public data and test reported results only after estimation. This is a partial reproduction, with no claim of third-party verification.
+This is an AI-assisted reimplementation, written from the text of version 8 without access to its programs. They are now in [replication_v8](../replication_v8/). The programs use public data and test reported results only after estimation. This is a partial reproduction, with no claim of third-party verification.
 
 ## Main result
 
@@ -15,10 +15,10 @@ The 38 markets contribute 5,984 forecasts. Neither the developed nor the emergin
 | [Table 1](results/table1.csv) | Two panels of 19 markets, 3,829 and 2,155 series-months. Ten MSEs plus four sample counts agree. |
 | [Table 9](results/table9.csv) | Ten target rows. All 110 comparisons agree, including no opening and the reported rejection times. |
 | [Table 10](results/table10.csv) | Fourteen correction–baseline pairs. All 126 point estimates, time and opening checks agree. The 95% intervals use new bootstrap draws. |
-| [Table 4 simulation](results/table4_simulation.csv) | Four normal experiments, each with 10,000 histories and four decision rules. New simulated quantiles differ from the paper. |
+| [Table 4 simulation](results/table4_simulation.csv) | Four normal experiments, each with 10,000 histories and four decision rules. Version 9 of the paper uses the same design with 50,000 histories. The quantiles of version 8 differ, see below. |
 | [Analytic checks](../checks/) | Table 2, the first two rows of Table 4 and the exit bounds. |
 
-The 250 comparisons include missing event indicators. Counts and months must agree exactly. For decimal estimates the tolerance is half the last printed unit. No pass rate is assigned to simulations or bootstrap limits. For example, for a perfect correction tested against zero, the fixed-bet median information is 7.4 here and 8.1 in Table 4. The difference is unresolved. The simulation clock skips inactive months, which carry zero information. The CSV includes the horizon and count still censored at that horizon.
+The 250 comparisons include missing event indicators. Counts and months must agree exactly. For decimal estimates the tolerance is half the last printed unit. No pass rate is assigned to simulations or bootstrap limits. For a perfect correction tested against zero, the fixed-bet median information is 7.4 here and was 8.1 in Table 4 of version 8. The difference comes from the design. Version 8 drew the size of the correction from a normal distribution, so that a month carried 0.1 units of information only on average, while the note of its table described the constant amount that is used here. Version 9 uses the constant amount and reports 7.5. With the same random numbers all 16 cells of this file agree with the program of version 9 ([check_table4.py](../replication_v9/code/check_table4.py)). The simulation clock skips inactive months, which carry zero information. The CSV includes the horizon and count still censored at that horizon.
 
 ## Run from the repository root
 
@@ -47,4 +47,4 @@ The first run needs internet access. To repeat the calculation using the downloa
 
 The public [JKP factor portfolios](https://jkpfactors.com/data) are from Theis Ingerslev Jensen, Bryan Kelly and Lasse Heje Pedersen (2023), [Is There a Replication Crisis in Finance?](https://doi.org/10.1111/jofi.13249). See the provider's [CC BY-NC 4.0 terms](https://creativecommons.org/licenses/by-nc/4.0/). This project uses capped value-weighted returns and reports aggregate calculations. No raw return panels are redistributed. Future revisions of provider files may change the hashes or estimates.
 
-The development panel, US long-history series, other simulation designs and remaining supplement analyses are outside this run. The gate tests check the specified statistical criteria under their assumptions. Failure to open does not establish that a correction can never help.
+The development panel, US long-history series, other simulation designs and remaining supplement analyses are outside this run. The original programs for them are in [replication_v9](../replication_v9/). The gate tests check the specified statistical criteria under their assumptions. Failure to open does not establish that a correction can never help.

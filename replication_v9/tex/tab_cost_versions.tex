@@ -1,0 +1,50 @@
+\begin{table}[htbp]
+\caption{Information needed for a decision under other designs of the simulation}\label{tab:cost-versions}
+\footnotesize
+{\setlength{\tabcolsep}{3.5pt}
+\emph{Panel A. All cells of Table~\ref*{M-tab:cost} of the paper}\par\vspace{2pt}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.29\linewidth}RRRR@{}}
+\toprule
+ & 0.1 units in every active month & 0.1 units on average, size varies & Earlier version, size varies & Public code, 0.1 units in every month\\
+Histories & 50,000 & 50,000 & 10,000 & 10,000\\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Perfect correction: some exposure helps}}\\
+Gate, $c=1$, fixed bets & 7.5\,/\,12.1 & 8.2\,/\,12.8 & 8.1\,/\,12.9 & 7.4\,/\,12.0\\
+Gate, $c=1.5$, damped bets & 11.0\,/\,16.4 & 11.7\,/\,16.9 & 11.7\,/\,17.0 & 11.0\,/\,16.4\\
+Average bound, $c=1$ & 8.3\,/\,13.4 & 9.2\,/\,14.3 & 9.1\,/\,14.5 & 8.2\,/\,13.5\\
+Average bound, $c=1.5$ & 13.0\,/\,19.8 & 14.0\,/\,20.5 & 14.0\,/\,20.7 & 12.9\,/\,19.8\\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Perfect correction: full exposure helps}}\\
+Gate, $c=1$, fixed bets & 25.8\,/\,45.5 & 26.8\,/\,47.0 & 26.9\,/\,46.9 & 25.8\,/\,45.5\\
+Gate, $c=1.5$, damped bets & 39.7\,/\,64.4 & 39.2\,/\,64.3 & 39.3\,/\,64.5 & 40.3\,/\,64.9\\
+Average bound, $c=1$ & 31.8\,/\,53.2 & 34.5\,/\,56.7 & 34.6\,/\,56.3 & 32.1\,/\,53.6\\
+Average bound, $c=1.5$ & 50.6\,/\,78.6 & 54.1\,/\,80.9 & 53.2\,/\,81.1 & 51.2\,/\,79.0\\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Useless correction: full exposure does not help}}\\
+Gate, $c=1$, fixed bets & 25.5\,/\,44.9 & 26.7\,/\,46.8 & 27.1\,/\,47.4 & 25.1\,/\,44.3\\
+Gate, $c=1.5$, damped bets & 39.6\,/\,64.0 & 39.1\,/\,64.4 & 38.9\,/\,64.8 & 39.3\,/\,63.8\\
+Average bound, $c=1$ & 28.9\,/\,50.2 & 28.1\,/\,49.2 & 28.2\,/\,49.7 & 28.6\,/\,49.8\\
+Average bound, $c=1.5$ & 48.3\,/\,76.6 & 48.1\,/\,76.4 & 47.9\,/\,76.4 & 48.4\,/\,76.8\\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Useless correction: half exposure does not help}}\\
+Gate, $c=1$, fixed bets & 97.5\,/\,179.7 & 99.6\,/\,182.1 & 101.7\,/\,183.6 & 98.7\,/\,180.3\\
+Gate, $c=1.5$, damped bets & 160.6\,/\,261.7 & 159.8\,/\,260.3 & 160.2\,/\,259.6 & 162.3\,/\,261.4\\
+Average bound, $c=1$ & 116.6\,/\,204.0 & 115.0\,/\,202.2 & 116.2\,/\,204.0 & 118.5\,/\,203.4\\
+Average bound, $c=1.5$ & 194.4\,/\,308.8 & 193.5\,/\,308.0 & 196.1\,/\,306.8 & 196.3\,/\,309.6\\
+\bottomrule
+\end{tabularx}}
+\par\vspace{7pt}
+{\setlength{\tabcolsep}{3.5pt}
+\emph{Panel B. Perfect correction, some exposure helps, by information in a month}\par\vspace{2pt}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.29\linewidth}RRRR@{}}
+\toprule
+ & 0.0101 units & 0.1 units & 0.9 units & 0.0101 units, median in years\\
+\midrule
+Gate, $c=1$, fixed bets & 6.8\,/\,11.4 & 7.5\,/\,12.0 & 10.8\,/\,15.3 & 56\\
+Gate, $c=1.5$, damped bets & 10.6\,/\,16.1 & 11.1\,/\,16.3 & 14.4\,/\,19.8 & 88\\
+Average bound, $c=1$ & 7.6\,/\,12.8 & 8.3\,/\,13.5 & 11.7\,/\,17.1 & 62\\
+Average bound, $c=1.5$ & 12.3\,/\,19.3 & 13.0\,/\,19.8 & 16.2\,/\,22.5 & 101\\
+\bottomrule
+\end{tabularx}}
+\tnote{Units at which half\,/\,80\% of the histories have reached the decision. First column of Panel A: Table~\ref*{M-tab:cost} of the paper. Size varies: the correction is drawn from a normal distribution, so that the information of a month is 0.1 times a squared standard normal variable. Panel B: 10,000 histories; 0.0101 units a month correspond to $\Rt=1\%$, 0.9 units to the pooled portfolio of the first set.}
+\end{table}

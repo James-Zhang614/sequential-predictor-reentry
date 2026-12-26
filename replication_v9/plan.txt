@@ -1,0 +1,45 @@
+PRE-ANALYSIS PLAN FOR REVISION 5
+Written on 22 December 2026 (Los Angeles), before the contents of the three new data files were opened.
+
+What was known when this was written: all results of revisions 3 and 4, and the four market panels (United States, Japan,
+United Kingdom, Canada) month by month. Of the new files only the names, sizes and server dates were known.
+
+A. NINETEEN DEVELOPED MARKETS (primary)
+   Files      Global Factor Data, [all_countries]_[all_factors]_[monthly]_[vw_cap]_[factor].zip (45,548,226 bytes) and
+              [all_countries]_[mkt]_[monthly]_[vw_cap]_[factor].zip (544,532 bytes), server date 4 August 2026.
+   Markets    The 23 developed markets of the JKP country classification without the four that revision 3 used:
+              AUS AUT BEL CHE DEU DNK ESP FIN FRA HKG IRL ISR ITA NLD NOR NZL PRT SGP SWE.
+   Entry      The first candidate forecast is for the first month from July 2000 on such that every later month through
+              December 2025 has complete market returns in its training window and at least 100 eligible predictors.
+              A market is used if at least 60 tuned forecasts remain. There is no other exclusion.
+   Procedure  Unchanged from revision 3: 120-month window, penalties .06 .10 .16 .22 .30, 60-month rolling validation,
+              six-month watchlist, ridge 12, predictors lagged one month, returns in percent.
+   Gate       Unchanged from revision 4: one portfolio a month with weights q/s2, both ledgers, alpha = 5%, c = 1, bets
+              1/8 1/4 1/2 1, grid of step .025, variance = larger of the 12- and 120-month variance of today's portfolio.
+              Ledgers start in the first tuned month (July 2005 for a market that enters in July 2000).
+   Primary    A1  Does the gate open by December 2025?
+              A2  Is full exposure ruled out (upper bound <= 1/2)?
+              A3  Is half exposure ruled out (upper bound <= 1/4)?
+              Pooled alignment with the standard error implied by its information.
+   Secondary  Change in MSE against Lasso, January 2012 to December 2025 (78 months after the first tuned month for a later
+              entrant), averaged over markets within a month and then over months, 12-month circular blocks, for the rules of
+              revision 4. The same gate for all 23 developed markets. Each market on its own.
+   Placebo    For markets that enter in July 2000 the returns of all markets are rolled together against the predictors by
+              200 evenly spaced lags of at least 60 months. The same runs with a planted alignment of 1/2 and 1.
+   Reading    A1 yes: the conclusion of revision 4 does not carry over to anomaly portfolios, and the paper must say so.
+              A2 yes: full exposure is rejected for anomaly portfolios as well. Neither: undecided, and the paper reports
+              how much information is missing. The result is reported whatever it is.
+   Sensitivity (reported in full, not used to choose): alpha 1% and 10%; at least 50 eligible predictors; watch windows of
+              3 and 12 months; ridge 3 and 48; one extra month of lag in the predictors.
+
+B. LONG US MARKET PANEL, UPDATED
+   Kenneth French factors to October 2026, design of revision 4 unchanged.
+   B1 the whole ledger on the current vintage; B2 the months that revision 4 did not have, December 2018 to October 2026.
+
+C. TWELVE INDUSTRIES, UPDATED
+   File 12_Industry_Portfolios_CSV.zip (139,331 bytes), value-weighted monthly returns, design of revision 4 unchanged.
+   C1 the ledger of revision 4 (data from January 1949, ledger from January 1969) continued to October 2026.
+   C2 a separate ledger that sees only months outside the revision 4 panel: from the first tuned month that data from July
+      1926 allow to December 1968, and April 2017 to October 2026.
+
+No other design will be tried on these panels. Anything added later is labelled as added later.

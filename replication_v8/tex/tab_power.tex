@@ -1,0 +1,37 @@
+\begin{table}[htbp]
+\caption{What the two records could have shown}\label{tab:power}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.12\linewidth}RRRRRR@{}}
+\toprule
+ & \multicolumn{3}{c}{Claims about every month} & \multicolumn{3}{c}{Claims about the average}\\
+\cmidrule(lr){2-4}\cmidrule(l){5-7}
+True $\theta$ & gate opens & full exposure approved & full exposure rejected & some exposure helped & full exposure rejected & half exposure rejected\\
+\midrule
+\multicolumn{7}{@{}l}{\emph{First set, pooled portfolio: 217 units on the clock, 217 effective}}\\
+\quad $0$ & 0\% & 0\% & 100\% & 0\% & 100\% & 50\%\\
+\quad $\frac14$ & 70\% & 0\% & 70\% & 41\% & 68\% & 0\%\\
+\quad $\frac12$ & 100\% & 1\% & 1\% & 100\% & 0\% & 0\%\\
+\quad $1$ & 100\% & 100\% & 0\% & 100\% & 0\% & 0\%\\
+\midrule
+\multicolumn{7}{@{}l}{\emph{Second set, pooled portfolio: 70 units on the clock, 70 effective}}\\
+\quad $0$ & 0\% & 0\% & 84\% & 0\% & 70\% & 4\%\\
+\quad $\frac14$ & 17\% & 0\% & 16\% & 4\% & 6\% & 0\%\\
+\quad $\frac12$ & 83\% & 0\% & 0\% & 60\% & 0\% & 0\%\\
+\quad $1$ & 100\% & 83\% & 0\% & 100\% & 0\% & 0\%\\
+\midrule
+\multicolumn{7}{@{}l}{\emph{First set, average market: 188 units on the clock, 45 effective}}\\
+\quad $0$ & 0\% & 0\% & 100\% & 0\% & 37\% & 1\%\\
+\quad $\frac14$ & 62\% & 0\% & 62\% & 1\% & 1\% & 0\%\\
+\quad $\frac12$ & 100\% & 0\% & 0\% & 26\% & 0\% & 0\%\\
+\quad $1$ & 100\% & 100\% & 0\% & 100\% & 0\% & 0\%\\
+\midrule
+\multicolumn{7}{@{}l}{\emph{Second set, average market: 67 units on the clock, 15 effective}}\\
+\quad $0$ & 0\% & 0\% & 80\% & 0\% & 2\% & 0\%\\
+\quad $\frac14$ & 16\% & 0\% & 15\% & 0\% & 0\% & 0\%\\
+\quad $\frac12$ & 80\% & 0\% & 0\% & 1\% & 0\% & 0\%\\
+\quad $1$ & 100\% & 80\% & 0\% & 44\% & 0\% & 0\%\\
+\bottomrule
+\end{tabularx}
+\tnote{Share of 10,000 simulated histories in which a statement is made by December 2025. Each history has the actual months, corrections and variance estimates of the record, normal errors with exactly that variance and a constant alignment $\theta$. Reference design, 5\% for each bound.}
+\end{table}

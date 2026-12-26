@@ -1,0 +1,45 @@
+PRE-ANALYSIS PLAN FOR REVISION 6, PART A: A SECOND SET OF MARKETS
+Written on 23 December 2026 (Los Angeles), before any number about these markets was computed or displayed.
+
+What was known when this was written
+   All results of revisions 3 to 5: the United States, Japan, the United Kingdom, Canada, the nineteen developed markets of the first plan (plan.txt),
+   the long US market panel and the twelve industries. The methods below that are new in revision 6 (real-time entry, the bounds for the average gain, the
+   cautious variance estimate, c = 1.5, damped bets as the reference) were chosen on those panels. The two files of Global Factor Data used here were
+   downloaded on 22 December 2026 for the first plan. The program that read them kept only the rows of the nineteen developed markets; of the other
+   countries not even the coverage has been looked at.
+
+1. DATA
+   Files      [all_countries]_[all_factors]_[monthly]_[vw_cap]_[factor].zip  SHA-256 c0c68ebfc6122a3b1f6e937fa2e55a55dd869b822e70399a1ae689c054f90d8e
+              [all_countries]_[mkt]_[monthly]_[vw_cap]_[factor].zip          SHA-256 5e2c34a8e0112cc4e97c8b3bcd5abca82ca794d7d9efdde87dfb3297a37bb935
+   Markets    Every three-letter country code in the market file except the 23 developed markets of the first plan and of the development set.
+   Entry      In real time. A market is forecast in month t if and only if, at the end of month t-1, its market returns of the last 120 months are complete and
+              at least 100 factor portfolios are observed in each of the last 121 months, the latest included. Markets may enter, leave and return.
+              The panel starts as early as the data allow and ends in December 2025. No market, month or return is removed for any other reason.
+2. FORECASTS (unchanged since revision 3)
+   120-month window; Lasso penalties .06 .10 .16 .22 .30; the penalty with the smallest squared error over the last 60 candidate forecasts of the market whose
+   outcome is known; watchlist of predictors selected in the last six months and dropped today; ridge 12; returns in percent and US dollars.
+3. EVIDENCE
+   Portfolio  Weights q / s2 over the markets with a forecast and an outcome, s2 the larger of the 12- and 120-month variance of the market.
+   Variance   The largest of three values: the variance of today's portfolio over the last 12 and 120 months, and the value implied by the separate variances and
+              the 120-month correlations shrunk as in Ledoit and Wolf (2004).
+   Bounds     Average gain: Theorem 4 with bets r0 * 2^(1-k), k = 0..7, centre 0, c = 1.5, 5% for each bound. Persistent claims: Theorem 2 with damped bets
+              1/8 1/4 1/2 1, c = 1.5, 5% for each bound, grid of step .025.
+4. PRIMARY QUESTIONS (correction of the Lasso by recently dropped predictors; each question has an error probability of 5%)
+   Q1  Does the gate open, that is, is the claim "never useful" rejected?
+   Q2  Is the claim rejected that full exposure (half exposure) lowered the risk of the pooled portfolio on average over the record?
+       Yes if the upper bound for the information-weighted average alignment is at most 1/2 (1/4) in December 2025.
+   Q3  Is the claim rejected that full exposure (half exposure) lowered the squared error of the average market on average over the record?
+       Yes if the upper bound for the alignment weighted by the average squared correction is at most 1/2 (1/4) in December 2025.
+5. SECONDARY
+   The persistent claims for full and half exposure. The common and the relative part of the corrections, standardised market losses, efficient weights. The
+   same analysis with the elastic net or the 120-month mean as the baseline, and with the Lasso, ridge, the elastic net and the equal-weighted combination
+   of one-predictor forecasts as corrections to the mean. Changes in mean squared error with 12-month circular blocks.
+6. SENSITIVITY (reported in full, not used to choose)
+   c = 1; c = 2; the variance estimate and the bets of the first plan with c = 1; at least 50 predictors; one more month of lag.
+7. EXPECTATION AND READING
+   From the first set I expect an alignment near zero, a closed gate, and a yes to Q2 for full exposure if the portfolio gathers more than about 60 units.
+   Q1 yes: the conclusion of the first set does not carry over, and the paper must say so. Q2 or Q3 yes with Q1 no: it carries over to that target. Neither:
+   undecided, and the paper reports how much information is missing. The result is reported whatever it is.
+
+The program is code/second_set.py. It was tested on the nineteen markets of the first plan. No other design will be tried on these markets before the result is
+reported; anything added later is labelled as added later.

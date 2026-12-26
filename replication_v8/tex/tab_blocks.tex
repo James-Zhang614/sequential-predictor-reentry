@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\caption{Block length and intervals for changes in average squared error}\label{tab:blocks}
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.3\linewidth}Rccccc@{}}
+\toprule
+Panel, correction, exposure & Change & 3 months & 6 months & 12 months & 24 months & 36 months\\
+\midrule
+First set, dropped predictors on Lasso, half & $0.48$ & $[0.15,\,0.87]$ & $[0.18,\,0.83]$ & $[0.22,\,0.76]$ & $[0.23,\,0.76]$ & $[0.22,\,0.77]$\\
+First set, dropped predictors on Lasso, full & $1.90$ & $[1.08,\,2.86]$ & $[1.08,\,2.99]$ & $[1.08,\,2.95]$ & $[1.03,\,3.00]$ & $[0.99,\,3.02]$\\
+First set, Lasso on mean, half & $0.39$ & $[-0.08,\,0.92]$ & $[0.07,\,0.76]$ & $[0.09,\,0.76]$ & $[0.09,\,0.77]$ & $[0.08,\,0.79]$\\
+First set, Lasso on mean, full & $1.62$ & $[0.48,\,3.05]$ & $[0.67,\,2.87]$ & $[0.59,\,3.02]$ & $[0.44,\,3.14]$ & $[0.39,\,3.24]$\\
+\midrule
+Second set, dropped predictors on Lasso, half & $0.56$ & $[-0.14,\,1.43]$ & $[-0.13,\,1.40]$ & $[-0.12,\,1.38]$ & $[-0.10,\,1.27]$ & $[-0.04,\,1.18]$\\
+Second set, dropped predictors on Lasso, full & $2.11$ & $[0.66,\,4.00]$ & $[0.61,\,4.07]$ & $[0.59,\,4.13]$ & $[0.56,\,3.92]$ & $[0.68,\,3.69]$\\
+Second set, Lasso on mean, half & $0.40$ & $[0.08,\,0.77]$ & $[0.12,\,0.72]$ & $[0.13,\,0.69]$ & $[0.16,\,0.68]$ & $[0.16,\,0.68]$\\
+Second set, Lasso on mean, full & $1.14$ & $[0.47,\,1.89]$ & $[0.54,\,1.80]$ & $[0.56,\,1.74]$ & $[0.60,\,1.73]$ & $[0.59,\,1.72]$\\
+\bottomrule
+\end{tabularx}
+\tnote{Circular block bootstrap of the monthly loss differences, 10,000 draws, conditional on the realised path of forecasts.}
+\end{table}

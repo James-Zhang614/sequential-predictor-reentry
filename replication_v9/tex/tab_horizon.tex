@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\caption{Years of monthly data before some positive exposure can be certified}\label{tab:horizon}
+\small
+\begin{tabularx}{\linewidth}{@{}lRRRRRRRR@{}}
+\toprule
+ & \multicolumn{4}{c}{Strict bound for every rule} & \multicolumn{4}{c}{Planning value, fixed total}\\
+\cmidrule(lr){2-5}\cmidrule(l){6-9}
+Predictability $\Rt$ & $p=1$ & $p=.6$ & $p=.3$ & $p=.15$ & $p=1$ & $p=.6$ & $p=.3$ & $p=.15$\\
+\midrule
+0.25\% & 127 & 211 & 423 & 845 & 206 & 343 & 685 & 1,370\\
+0.5\% & 63 & 105 & 211 & 422 & 103 & 171 & 342 & 684\\
+1\% & 31 & 52 & 105 & 210 & 51 & 85 & 170 & 340\\
+2\% & 16 & 26 & 52 & 104 & 25 & 42 & 84 & 168\\
+4\% & 7.6 & 13 & 25 & 51 & 12 & 21 & 41 & 82\\
+\bottomrule
+\end{tabularx}
+\tnote{Necessary lengths of the record by \cref{cor:horizon}, under the conditions of \cref{rem:conditions}: normal errors, false approval probability 5\%, power 80\%, timing factor $h=1$. For other values the entries are divided by $h$. $p$ is the share of months in which the correction is active, and $\Rt$ refers to those months. The claim that the best exposure helps needs four times as long.}
+\end{table}

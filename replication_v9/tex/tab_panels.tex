@@ -1,0 +1,42 @@
+\begin{table}[htbp]
+\caption{Other panels by target, and pooling with efficient weights}\label{tab:panels}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.21\linewidth}RRRRcRRRR@{}}
+\toprule
+ & & & \multicolumn{2}{c}{Information} & Average & \multicolumn{2}{c}{Full rejected} & \multicolumn{2}{c}{Half rejected}\\
+\cmidrule(lr){4-5}\cmidrule(lr){7-8}\cmidrule(l){9-10}
+Target & $\hat\theta$ & (N--W) & clock & eff. & alignment $[L_n,U_n]$ & each & avg. & each & avg.\\
+\midrule
+\multicolumn{10}{@{}l}{\emph{Development markets, July 1993 to December 2025 (390 months)}}\\
+Pooled portfolio & $0.14$ & (0.19) & 30 & 30 & $[-0.48,\,0.83]$ & -- & -- & -- & --\\
+Average market & $-0.04$ & (0.28) & 29 & 17 & $[-0.75,\,0.91]$ & -- & -- & -- & --\\
+\quad common part & $-0.30$ & (0.57) & 5.1 & 4.5 & $[-1.70,\,1.54]$ & -- & -- & -- & --\\
+\quad relative part & $0.21$ & (0.12) & 50 & 43 & $[-0.37,\,0.77]$ & -- & -- & -- & --\\
+Pooled portfolio, efficient weights & $0.04$ & (0.17) & 41 & 41 & $[-0.50,\,0.63]$ & 184 & -- & -- & --\\
+\midrule
+\multicolumn{10}{@{}l}{\emph{Twelve US industries, January 1969 to October 2026 (694 months)}}\\
+Pooled portfolio & $0.05$ & (0.05) & 276 & 276 & $[-0.18,\,0.28]$ & 150 & 207 & -- & --\\
+Average market & $0.03$ & (0.06) & 228 & 106 & $[-0.34,\,0.40]$ & 178 & 411 & -- & --\\
+\quad common part & $-0.27$ & (0.36) & 43 & 8.2 & $[-1.35,\,1.10]$ & 539 & -- & -- & --\\
+\quad relative part & $0.05$ & (0.06) & 202 & 98 & $[-0.32,\,0.43]$ & 365 & 519 & -- & --\\
+Pooled portfolio, efficient weights & $0.03$ & (0.05) & 348 & 348 & $[-0.17,\,0.23]$ & 96 & 140 & 518 & 651\\
+\midrule
+\multicolumn{10}{@{}l}{\emph{US market index, July 1946 to October 2026 (964 months)}}\\
+Pooled portfolio & $0.09$ & (0.28) & 14 & 14 & $[-0.92,\,0.93]$ & -- & -- & -- & --\\
+Average market & $0.04$ & (0.28) & 14 & 13 & $[-0.95,\,0.97]$ & -- & -- & -- & --\\
+\midrule
+\multicolumn{10}{@{}l}{\emph{All 42 markets, July 1993 to December 2025 (390 months), descriptive}}\\
+Pooled portfolio & $-0.08$ & (0.06) & 301 & 301 & $[-0.29,\,0.13]$ & 183 & 186 & 254 & 254\\
+Average market & $-0.03$ & (0.07) & 259 & 52 & $[-0.55,\,0.45]$ & 189 & 335 & 258 & --\\
+\quad common part & $-0.05$ & (0.38) & 3.6 & 2.4 & $[-2.49,\,2.20]$ & -- & -- & -- & --\\
+\quad relative part & $-0.02$ & (0.05) & 524 & 276 & $[-0.23,\,0.21]$ & 187 & 190 & 232 & 323\\
+Pooled portfolio, efficient weights & $-0.02$ & (0.04) & 826 & 826 & $[-0.16,\,0.10]$ & 178 & 177 & 182 & 186\\
+\midrule
+\multicolumn{10}{@{}l}{\emph{Efficient weights in the two sets}}\\
+First set & $-0.03$ & (0.05) & 593 & 593 & $[-0.18,\,0.12]$ & 31 & 29 & 39 & 41\\
+Second set & $-0.14$ & (0.08) & 97 & 97 & $[-0.50,\,0.24]$ & 119 & 120 & 170 & 215\\
+\bottomrule
+\end{tabularx}
+\tnote{The layout is that of Table~\ref*{M-tab:targets} of the paper. For one series the portfolio target measures risk in units of its variance estimate.}
+\end{table}

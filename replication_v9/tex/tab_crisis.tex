@@ -1,0 +1,20 @@
+\begin{table}[htbp]
+\caption{Crises that raise volatility and correlation in all markets at once}\label{tab:crisis}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.32\linewidth}RRRRRRRRR@{}}
+\toprule
+ & & \multicolumn{5}{c}{Reference design} & \multicolumn{3}{c}{First plan}\\
+\cmidrule(lr){3-7}\cmidrule(l){8-10}
+Scenario & Units & Ratio & Gate & Symm. & Var. & Avg. & Ratio & Gate & Avg.\\
+\midrule
+Calm throughout, corrections agree & 64 & 1.05 & 0.3\% & 1.8\% & 0.3\% & 0.1\% & 1.06 & 1.7\% & 1.7\%\\
+Calm throughout, corrections disagree & 381 & 0.97 & 0.2\% & 2.6\% & 0.2\% & 0.1\% & 1.05 & 1.8\% & 2.0\%\\
+Crises, symmetric shocks, corrections agree & 38 & 1.11 & 0.1\% & 1.2\% & 0.2\% & 0.3\% & 1.11 & 1.1\% & 1.7\%\\
+Crises, symmetric shocks, corrections disagree & 295 & 0.92 & 0.3\% & 2.3\% & 0.3\% & 0.0\% & 1.04 & 1.6\% & 2.0\%\\
+Crises, common shock skewed to the left, corrections agree & 39 & 1.12 & 0.2\% & 1.3\% & 0.3\% & 0.4\% & 1.13 & 1.5\% & 1.9\%\\
+Crises, common shock skewed to the left, corrections disagree & 296 & 0.93 & 0.2\% & 2.2\% & 0.2\% & 0.0\% & 1.05 & 1.4\% & 1.7\%\\
+\bottomrule
+\end{tabularx}
+\tnote{3,000 histories of a panel of 18 markets and 300 months with useless corrections. Months are calm (volatility 4, correlation 0.55) or in crisis (volatility 9, correlation 0.9). Ratio: information-weighted mean of squared standardised errors of the portfolio. Gate, symmetric (symm.) and variance (var.) ledger: share of histories in which it ever approves the correction. Avg.: either average bound is ever wrong, nominal level 10\%.}
+\end{table}

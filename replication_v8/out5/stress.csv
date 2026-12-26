@@ -1,0 +1,7 @@
+law,gate,sym,var,damped,t_test
+Both hold: Gaussian,0.01835,0.02425,0.02315,0.0197,0.30515
+Symmetry fails: rare large losses,0.01505,0.10665,0.0151,0.02065,0.48465
+Symmetry fails: rare large gains,0.004,0.004,0.0228,0.00445,0.1659
+Envelope fails: variance four times too low,0.03415,0.03415,0.5349,0.03425,0.3035
+Envelope fails: infinite variance (Cauchy),0.0417,0.0417,0.99925,0.04175,0.2247
+"Both fail: rare large losses, variance four times too low",0.20665,0.20665,0.99995,0.1803,0.4831

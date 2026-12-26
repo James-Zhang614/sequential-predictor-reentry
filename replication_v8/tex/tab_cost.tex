@@ -1,0 +1,20 @@
+\begin{table}[htbp]
+\caption{Units of information needed for a decision, $\alpha=5\%$}\label{tab:cost}
+\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.33\linewidth}RRRR@{}}
+\toprule
+ & \multicolumn{2}{c}{Correction is perfect, $\theta=1$} & \multicolumn{2}{c}{Correction is useless, $\theta=0$}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+To be shown & some exposure helps & full exposure helps & full does not help & half does not help\\
+\midrule
+Every rule, expected information, strict bound & 3.8 & 15 & 15 & 61\\
+One look, total fixed in advance & 6.2 & 25 & 25 & 99\\
+\midrule
+Gate, $c=1$, fixed bets & 8.1\,/\,13 & 27\,/\,47 & 27\,/\,47 & 102\,/\,184\\
+Gate, $c=1.5$, damped bets & 12\,/\,17 & 39\,/\,64 & 39\,/\,65 & 160\,/\,260\\
+Average bound, $c=1$ & 9.1\,/\,15 & 35\,/\,56 & 28\,/\,50 & 116\,/\,204\\
+Average bound, $c=1.5$ & 14\,/\,21 & 53\,/\,81 & 48\,/\,76 & 196\,/\,307\\
+\bottomrule
+\end{tabularx}
+\tnote{First two rows: \cref{thm:ceiling} for 80\% power. Other rows: information at which half\,/\,80\% of 10,000 simulated histories have reached the decision. Normal errors with known variance, 90\% of months active, 0.1 units of information in an active month. The gate answers for every month, the average bound for the average.}
+\end{table}

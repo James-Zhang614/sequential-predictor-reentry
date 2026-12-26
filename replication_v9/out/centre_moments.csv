@@ -1,0 +1,31 @@
+case,centre,noise,above,below
+useless,0.0,0.7819,0.0,0.0
+useless,0.25,0.7819,0.0,0.1314
+useless,0.5,0.7819,0.0,0.5255
+useless,1.0,0.7819,0.0,2.1021
+useless,running,0.7819,0.0,0.0209
+half right,0.0,0.7611,0.5164,0.0
+half right,0.25,0.7611,0.1291,0.0
+half right,0.5,0.7611,0.0,0.0
+half right,1.0,0.7611,0.0,0.5164
+half right,running,0.7611,0.0363,0.008
+perfect,0.0,0.7302,1.8731,0.0
+perfect,0.25,0.7302,1.0536,0.0
+perfect,0.5,0.7302,0.4683,0.0
+perfect,1.0,0.7302,0.0,0.0
+perfect,running,0.7302,0.0729,0.0
+perfect in half of the markets,0.0,0.7747,0.7789,0.0
+perfect in half of the markets,0.25,0.7747,0.3482,0.0126
+perfect in half of the markets,0.5,0.7747,0.1121,0.0917
+perfect in half of the markets,1.0,0.7747,0.0,0.6733
+perfect in half of the markets,running,0.7747,0.1294,0.0975
+"perfect until 2012, then useless",0.0,0.7659,0.6378,0.0
+"perfect until 2012, then useless",0.25,0.7659,0.3588,0.0877
+"perfect until 2012, then useless",0.5,0.7659,0.1595,0.3507
+"perfect until 2012, then useless",1.0,0.7659,0.0,1.4027
+"perfect until 2012, then useless",running,0.7659,0.0574,0.2899
+"useless until 2012, then perfect",0.0,0.7313,1.3561,0.0
+"useless until 2012, then perfect",0.25,0.7313,0.7628,0.0364
+"useless until 2012, then perfect",0.5,0.7313,0.339,0.1457
+"useless until 2012, then perfect",1.0,0.7313,0.0,0.5828
+"useless until 2012, then perfect",running,0.7313,0.3354,0.0112

@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\caption{Largest envelope constant at which a claim about the average is still rejected}\label{tab:breakdown}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.25\linewidth}RcRRRcRR@{}}
+\toprule
+ & \multicolumn{4}{c}{Centre zero, reference design} & \multicolumn{4}{c}{Running centre}\\
+\cmidrule(lr){2-5}\cmidrule(l){6-9}
+Panel and target & Second moment & $[L_n,U_n]$ & full & half & Second moment & $[L_n,U_n]$ & full & half\\
+\midrule
+First set, pooled portfolio & 1.17 & $[-0.34,\,0.15]$ & 7.8 & 2.8 & 1.17 & $[-0.34,\,0.15]$ & 7.8 & 2.8\\
+First set, average market & 1.19 & $[-0.57,\,0.48]$ & 1.6 & 0.6 & 1.19 & $[-0.57,\,0.48]$ & 1.6 & 0.6\\
+First set, relative part & 1.03 & $[-0.27,\,0.21]$ & 7.3 & 2.1 & 1.02 & $[-0.27,\,0.21]$ & 7.3 & 2.1\\
+\midrule
+Second set, pooled portfolio & 0.97 & $[-0.60,\,0.27]$ & 3.5 & 1.4 & 1.00 & $[-0.60,\,0.27]$ & 3.5 & 1.4\\
+Second set, average market & 0.61 & $[-1.04,\,0.97]$ & -- & -- & 0.62 & $[-1.04,\,0.97]$ & -- & --\\
+Second set, relative part & 0.58 & $[-0.61,\,0.55]$ & 1.1 & -- & 0.57 & $[-0.61,\,0.55]$ & 1.1 & --\\
+\bottomrule
+\end{tabularx}
+\tnote{Second moment: sum of the squared centred statistics divided by the sum of their variance estimates, both over the whole record. The bounds use $c=1.5$. Full and half: largest $c$ at which the claim that this exposure lowered risk on average is rejected in December 2025. Values below 1.5 mean that the claim is not rejected in the reference design; a dash means that no positive $c$ would reject it.}
+\end{table}

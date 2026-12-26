@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\caption{Mean squared error of five baseline forecasts}\label{tab:baselines}
+\small
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.24\linewidth}RlRRRRRR@{}}
+\toprule
+Panel & Series & Ledger & Series-months & Mean & Combi\-nation & Ridge & Elastic net & Lasso\\
+\midrule
+Development markets & 4 & 1993--2025 & 1,128 & \textbf{23.01} & 23.02 & 23.26 & 23.33 & 23.39\\
+First set & 19 & 2005--2025 & 3,829 & 39.54 & \textbf{39.37} & 40.56 & 41.03 & 41.16\\
+Second set & 19 & 2008--2025 & 2,155 & \textbf{40.38} & 40.50 & 41.28 & 41.66 & 41.52\\
+US market index & 1 & 1946--2026 & 964 & \textbf{18.64} & 18.70 & 19.00 & 18.92 & 18.98\\
+US industries, relative returns & 12 & 1969--2026 & 8,328 & \textbf{12.16} & 12.16 & 12.47 & 12.48 & 12.49\\
+\bottomrule
+\end{tabularx}
+\tnote{Squared percentage points, averaged over the series in the ledger in each month and then over months. Mean: average of the last 120 months. Combination: equal-weighted average of one-predictor regressions. All penalties are chosen with the same rolling rule. Bold: lowest value of the row.}
+\end{table}

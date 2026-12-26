@@ -1,0 +1,14 @@
+item,value
+four_2012_info,20.68950797735971
+four_2012_theta,0.4014624617011762
+four_2012_se,0.2198492146899349
+four_2012_robust,0.17978214272425175
+mse_mean four markets,22.27274693215342
+mse_lasso four markets,22.765825204254124
+mse_mean new markets,25.61580662874488
+mse_lasso new markets,25.96969619330428
+better_mean,13.0
+mse_mean US market,19.00256403511412
+mse_lasso US market,19.37154455482894
+mse_mean industries,12.605395487447955
+mse_lasso industries,12.960225220431854

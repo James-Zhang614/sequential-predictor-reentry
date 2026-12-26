@@ -1,0 +1,47 @@
+\begin{table}[htbp]
+\caption{Sensitivity of the main results}\label{tab:sensitivity}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.3\linewidth}RRcRRRR@{}}
+\toprule
+ & & & & \multicolumn{2}{c}{Full exposure rejected} & \multicolumn{2}{c}{Half exposure rejected}\\
+\cmidrule(lr){5-6}\cmidrule(l){7-8}
+Check & $\hat\theta$ & units & $[L_n,U_n]$ & every month & on average & every month & on average\\
+\midrule
+\multicolumn{8}{@{}l}{\emph{Second set, pooled portfolio (checks listed in the second plan)}}\\
+Reference design & $-0.19$ & 70 & $[-0.60,\,0.27]$ & 138 & 146 & 201 & --\\
+$c=1$ & $-0.19$ & 70 & $[-0.50,\,0.18]$ & 120 & 133 & 154 & 200\\
+$c=2$ & $-0.19$ & 70 & $[-0.68,\,0.33]$ & 146 & 159 & -- & --\\
+Settings of the first plan & $-0.18$ & 75 & $[-0.47,\,0.18]$ & 120 & 133 & 168 & 200\\
+At least 50 predictors & $-0.12$ & 87 & $[-0.51,\,0.29]$ & 175 & 183 & -- & --\\
+One more month of lag & $-0.03$ & 70 & $[-0.45,\,0.43]$ & 148 & 164 & -- & --\\
+Bounds centred at $\frac14$ (added later) &  &  & $[-0.55,\,0.28]$ &  & 146 &  & --\\
+\midrule
+\multicolumn{8}{@{}l}{\emph{Second set, average market}}\\
+Reference design & $-0.04$ & 67 & $[-1.04,\,0.97]$ & 146 & -- & 202 & --\\
+$c=1$ & $-0.04$ & 67 & $[-0.92,\,0.85]$ & 120 & -- & 165 & --\\
+$c=2$ & $-0.04$ & 67 & $[-1.15,\,1.09]$ & 151 & -- & -- & --\\
+Settings of the first plan & $-0.04$ & 73 & $[-0.92,\,0.85]$ & 119 & -- & 159 & --\\
+At least 50 predictors & $0.13$ & 82 & $[-0.66,\,0.86]$ & 184 & -- & -- & --\\
+One more month of lag & $-0.10$ & 64 & $[-0.99,\,0.82]$ & 146 & -- & -- & --\\
+Bounds centred at $\frac14$ (added later) &  &  & $[-1.03,\,0.98]$ &  & -- &  & --\\
+\midrule
+\multicolumn{8}{@{}l}{\emph{First set, pooled portfolio}}\\
+Reference design & $-0.09$ & 217 & $[-0.34,\,0.15]$ & 45 & 38 & 103 & 105\\
+$c=1$ & $-0.09$ & 217 & $[-0.29,\,0.09]$ & 44 & 31 & 105 & 41\\
+$c=2$ & $-0.09$ & 217 & $[-0.39,\,0.19]$ & 51 & 41 & 106 & 145\\
+$c=3$ & $-0.09$ & 217 & $[-0.45,\,0.26]$ & 59 & 80 & 163 & --\\
+Settings of the first plan & $-0.10$ & 265 & $[-0.27,\,0.07]$ & 34 & 31 & 106 & 40\\
+Bounds centred at $\frac14$ (added later) &  &  & $[-0.32,\,0.16]$ &  & 40 &  & 128\\
+\midrule
+\multicolumn{8}{@{}l}{\emph{First set, average market}}\\
+Reference design & $-0.01$ & 188 & $[-0.57,\,0.48]$ & 59 & 224 & 110 & --\\
+$c=1$ & $-0.01$ & 188 & $[-0.45,\,0.36]$ & 59 & 109 & 110 & --\\
+$c=2$ & $-0.01$ & 188 & $[-0.65,\,0.59]$ & 70 & -- & 146 & --\\
+$c=3$ & $-0.01$ & 188 & $[-0.79,\,0.74]$ & 92 & -- & 171 & --\\
+Settings of the first plan & $-0.01$ & 218 & $[-0.45,\,0.35]$ & 50 & 106 & 147 & --\\
+Bounds centred at $\frac14$ (added later) &  &  & $[-0.54,\,0.53]$ &  & -- &  & --\\
+\bottomrule
+\end{tabularx}
+\tnote{Months until the claim is rejected, for average claims for good. The gate stays closed in every row.}
+\end{table}

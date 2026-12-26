@@ -1,0 +1,5 @@
+DEVIATIONS FROM plan.txt
+2026-12-23T06:02:27+00:00, after coverage of the predictors was read and before any forecast for the new markets was computed.
+1  No market has 100 eligible predictors in July 2000, so the placebo sample as written (markets that enter in July 2000) is
+   empty. The placebo uses every market that qualifies and whose returns are complete from the first month that any of them
+   needs, 120 months before the earliest entry. The returns are rolled over that common calendar.

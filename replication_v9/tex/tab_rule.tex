@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\caption{The complete monitoring rule in the experiments of \cref{tab:exact}}\label{tab:rule}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.22\linewidth}RRRRRRRRRRR@{}}
+\toprule
+ & \multicolumn{2}{c}{Opening} & \multicolumn{2}{c}{Fixed exposure} & \multicolumn{4}{c}{Rule, openings expire after} & \multicolumn{3}{c}{60 months, futility stop}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-9}\cmidrule(l){10-12}
+Corrections are & runs & month & full & half & never & 120 & 60 & 36 & stops & month & gain\\
+\midrule
+Useless, $\theta=0$ & 0\% & -- & $-140.9$ & $-35.2$ & $0$ & $0$ & $0$ & $0$ & 99\% & 118 & $0$\\
+Half right, $\theta=\frac12$ & 99\% & 117 & $0$ & $+36.2$ & $+9.7$ & $+9.3$ & $+5.0$ & $+2.4$ & 0\% & -- & $+5.0$\\
+Perfect, $\theta=1$ & 100\% & 48 & $+138.1$ & $+103.6$ & $+88.5$ & $+88.5$ & $+82.1$ & $+47.0$ & 0\% & -- & $+82.1$\\
+\midrule
+Perfect in half of the markets & 99\% & 103 & $+8.9$ & $+39.6$ & $+13.4$ & $+12.8$ & $+7.1$ & $+3.3$ & 0\% & -- & $+7.1$\\
+Perfect until 2012, then useless & 96\% & 48 & $-70.6$ & $+0.5$ & $-10.0$ & $-4.1$ & $+3.0$ & $+4.8$ & 72\% & 199 & $+3.0$\\
+Useless until 2012, then perfect & 100\% & 144 & $+68.0$ & $+69.0$ & $+36.4$ & $+36.4$ & $+36.3$ & $+30.7$ & 24\% & 71 & $+29.4$\\
+\bottomrule
+\end{tabularx}
+\tnote{Entries without a unit are true gains: the sum over the ledger of the conditional expectation of the reduction in portfolio risk, in units of the portfolio's variance estimate, averaged over the runs. Positive is better. Opening: share of runs with at least one opening and median month of the first. $\alpha=5\%$, $\alpha_c=10\%$, no cap. The futility stop ends the watch when full exposure is rejected for every month.}
+\end{table}

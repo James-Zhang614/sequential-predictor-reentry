@@ -1,0 +1,33 @@
+check,value,limit,holds
+"Lemma 1(c): derivative of log K(u) - u + u^2/10 minus u(u-1)(u-2)/(10K(u)), by computer algebra",0.0,0.0,True
+Lemma 1(c): value at its positive minimum u = 2,0.009437912434100375,0.0,True
+"Lemma 1(c): the same at u = -1, where the left branch ends",0.4068528194400547,0.0,True
+"Lemma 1(a): cosh u <= exp(u^2/2), smallest ratio (2k)!/(2^k k!) of the series",1.0,1.0,True
+"Theorem 4: worst one-step expectation minus its bound, over all laws on a grid",5.8688609527735025e-12,1e-09,True
+"Theorem 1(iii): information used by Wald's test, 0.500 units a month (power 0.866, size 0.0367)",5.1052475,4.94633641110933,True
+"Theorem 1(iii): information used by Wald's test, 0.050 units a month (power 0.824, size 0.0455)",4.205494749999997,4.180258370671664,True
+"Theorem 1(iii): information used by Wald's test, 0.005 units a month (power 0.808, size 0.0492)",3.9208000999999735,3.9064775693007134,True
+Remark: best power with mean information 6.18 when the design does not react to errors,0.7999999999999998,0.8,True
+Corollary 1: relative gap between p h R2/(1 - R2) and the information per month,1.1102230246251565e-16,1e-09,True
+"Corollary 2: variance ledger reaches 20, low month first (slack 0)",0.0185,0.05,True
+"Theorem 4: lower bound above the true average at some time, low month first (slack 0)",0.0104,0.05,True
+"Corollary 2: variance ledger reaches 20, always at the envelope",0.0201,0.05,True
+"Theorem 4: lower bound above the true average at some time, always at the envelope",0.01165,0.05,True
+"Corollary 2: variance ledger reaches 20, always 1.5 times the envelope",0.0436,0.05,True
+"Theorem 4: lower bound above the true average at some time, always 1.5 times the envelope",0.0258,0.05,True
+"Theorem 2: l_n above the largest alignment so far, wandering alignment",0.0,0.05,True
+"Theorem 2: u_n below the smallest alignment so far, wandering alignment",0.0,0.05,True
+"Theorem 4: L_n above the running average, wandering alignment",0.003,0.05,True
+"Theorem 4: U_n below the running average, wandering alignment",0.025333333333333333,0.05,True
+"Theorem 2: both bounds hold together, share of failures, constant alignment",0.039,0.1,True
+"Theorem 2: the bounds cross, constant alignment",0.0,0.1,True
+Example after Theorem 2: gate opens although each month satisfies one assumption,0.3214,,True
+Proposition 4: false approvals of the rule that approves after 1 straight successes with probability 0.10,0.05,0.05,True
+Proposition 4: false approvals of the rule that approves after 3 straight successes with probability 0.40,0.05,0.05,True
+Proposition 4: false approvals of the rule that approves after 4 straight successes with probability 0.80,0.05,0.05,True
+"Corollary 4: damage before a certain exit, exposure 0.2, one-sided Wald test",18.620549999999525,18.420680743952367,True
+"Corollary 4: damage before a certain exit, exposure 1, one-sided Wald test",18.620549999999525,18.420680743952367,True
+"Corollary 4: damage before a certain exit, exposure moving between 0.2 and 1, one-sided Wald test",18.573825085179035,18.420680743952367,True
+Corollary 4: the same test ends an exposure that breaks even,0.0953,0.1,True
+"Proposition 6: a useless correction is ever exposed, restarts included",0.008666666666666666,0.05,True
+Proposition 6: a perfect correction is ever closed by the reversed ledgers,0.0,0.1,True

@@ -1,0 +1,28 @@
+\begin{table}[htbp]
+\caption{First set: entry rule of the first plan and entry in real time}\label{tab:realtime}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.31\linewidth}RRRR@{}}
+\toprule
+ & \multicolumn{2}{c}{Settings of the first plan} & \multicolumn{2}{c}{Reference design}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+ & entry looks ahead & entry in real time & entry looks ahead & entry in real time\\
+\midrule
+Markets & 18 & 19 & 18 & 19\\
+Market-months in the ledger & 3,799 & 3,829 & 3,799 & 3,829\\
+Average alignment (Newey--West) & $-0.105$ (0.073) & $-0.098$ (0.072) & $-0.093$ (0.065) & $-0.088$ (0.064)\\
+Units of information & 266.9 & 265.4 & 217.8 & 217.2\\
+Gate opens & never & never & never & never\\
+\midrule
+Every month: full exposure rejected & 34 (2008-09) & 34 (2008-09) & 45 (2009-08) & 45 (2009-08)\\
+Every month: half exposure rejected & 105 (2014-08) & 106 (2014-09) & 103 (2014-06) & 103 (2014-06)\\
+Bounds $[L_n,U_n]$ in December 2025 & $[-0.27,\,0.06]$ & $[-0.27,\,0.07]$ & $[-0.35,\,0.14]$ & $[-0.34,\,0.15]$\\
+On average: full exposure rejected & 31 (2008-06) & 31 (2008-06) & 38 (2009-01) & 38 (2009-01)\\
+On average: half exposure rejected & 40 (2009-03) & 40 (2009-03) & 105 (2014-08) & 105 (2014-08)\\
+\midrule
+Change in mean squared error, half & $+0.484$ & $+0.481$ & $+0.484$ & $+0.481$\\
+Change in mean squared error, full & $+1.911$ & $+1.901$ & $+1.911$ & $+1.901$\\
+\bottomrule
+\end{tabularx}
+\tnote{Pooled portfolio. Entries such as 34 (2008-09) give the number of ledger months until the claim is rejected, for the average claims for good, and the calendar month. Settings of the first plan: $c=1$, fixed bets, variance of the portfolio over 12 or 120 months. The average bounds were not part of the first plan.}
+\end{table}

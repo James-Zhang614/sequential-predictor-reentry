@@ -1,0 +1,27 @@
+\begin{table}[htbp]
+\caption{Corrections by dropped predictors: results by target}\label{tab:targets}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.21\linewidth}RRRRcRRRR@{}}
+\toprule
+ & & & \multicolumn{2}{c}{Information} & Average & \multicolumn{2}{c}{Full rejected} & \multicolumn{2}{c}{Half rejected}\\
+\cmidrule(lr){4-5}\cmidrule(lr){7-8}\cmidrule(l){9-10}
+Target & $\hat\theta$ & (N--W) & clock & eff. & alignment $[L_n,U_n]$ & each & avg. & each & avg.\\
+\midrule
+\multicolumn{10}{@{}l}{\emph{First set, nineteen developed markets, December 2005 to December 2025 (241 months)}}\\
+Pooled portfolio & $-0.09$ & (0.06) & 217 & 217 & $[-0.34,\,0.15]$ & 45 & 38 & 103 & 105\\
+Average market, standardised & $-0.06$ & (0.08) & 217 & 90 & $[-0.46,\,0.28]$ & 45 & 82 & 103 & --\\
+Average market & $-0.01$ & (0.08) & 188 & 45 & $[-0.57,\,0.48]$ & 59 & 224 & 110 & --\\
+\quad common part & $0.41$ & (0.90) & 0.9 & 0.6 & $[-4.70,\,4.58]$ & -- & -- & -- & --\\
+\quad relative part & $-0.05$ & (0.05) & 471 & 229 & $[-0.27,\,0.21]$ & 35 & 43 & 43 & 156\\
+\midrule
+\multicolumn{10}{@{}l}{\emph{Second set, nineteen emerging markets, January 2008 to December 2025 (216 months)}}\\
+Pooled portfolio & $-0.19$ & (0.10) & 70 & 70 & $[-0.60,\,0.27]$ & 138 & 146 & 201 & --\\
+Average market, standardised & $-0.14$ & (0.12) & 70 & 20 & $[-0.94,\,0.69]$ & 138 & -- & 201 & --\\
+Average market & $-0.04$ & (0.16) & 67 & 15 & $[-1.04,\,0.97]$ & 146 & -- & 202 & --\\
+\quad common part & $-0.06$ & (0.32) & 3.0 & 2.7 & $[-2.47,\,2.38]$ & -- & -- & -- & --\\
+\quad relative part & $-0.02$ & (0.12) & 95 & 47 & $[-0.61,\,0.55]$ & 107 & -- & 154 & --\\
+\bottomrule
+\end{tabularx}
+\tnote{Reference design, $\alpha=5\%$ for each bound. The gate never opens for any target. Full and half rejected: number of months until the claim that this exposure helped in \emph{each} active month, or on \emph{average}, is rejected; for average claims the month from which it stays rejected. A dash means not rejected by December 2025. Clock: $\sum b_t^2/\varsigma_t^2$, which drives claims about each month. Effective (eff.): $(\sum b_t)^2/\sum\varsigma_t^2$, which drives claims about the average. Units of different targets do not add up. N--W: Newey--West error.}
+\end{table}
